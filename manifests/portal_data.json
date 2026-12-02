@@ -1,6 +1,23 @@
 {
   "updates": [
     {
+      "id": "up-1796175478801",
+      "version": "1.0.1-rg07",
+      "title": "1.0.1-rg07",
+      "date": "2026-12-02",
+      "tag": "Bản cập nhật mới",
+      "tagColor": "emerald",
+      "summary": "1.0.1-rg07",
+      "details": [
+        "+Thêm tự động duyệt gia hạn từ bot (nút cập nhật): triển khai QR gia hạn tự động hóa cho bớt việc, agent sẽ nhận diện tin nhắn ck để xử lý không cần qua t nữa",
+        "+Chi phí AI của GG đã thay đổi lớn, nên chính sách giá của bot cũng đã tăng thêm (+10k)",
+        "+Xử lý tình trạng lag khi mở bot ở rg06: do tranh chấp quyền gọi khởi động ở vài luồng nên bị đơ đơ ",
+        "+Xử lý luồng nhận quà 40npc: vấn đề là luồng này vẫn hoạt động, nhưng quá trình triển khai có thể bị quái bắt hoặc gặp lỗi ở bước trung gian (chưa xác định được nguyên nhân) > đoán lỗi sửa tạm",
+        "+Thêm 1 nút hẹn giờ như mong muốn của ae từ trước",
+        "+Xử lý tình trạng đánh 12 lượt bị dis : không chắc có sửa đúng lỗi không, cần tự test thêm"
+      ]
+    },
+    {
       "id": "up-1795677145676",
       "version": "1.0.1-rg01",
       "title": "rg01",
@@ -136,5 +153,5 @@
   ],
   "serverStatus": "Máy chủ vận hành ổn định",
   "baselineVersion": "1.0.1-rf75",
-  "lastUpdated": "2026-11-26T07:12:43.084Z"
+  "lastUpdated": "2026-12-02T01:38:30.833Z"
 }
