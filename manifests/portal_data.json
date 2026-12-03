@@ -1,6 +1,22 @@
 {
   "updates": [
     {
+      "id": "up-1796309150495",
+      "version": "[ Rg08 ]",
+      "title": "[ Rg08 ]",
+      "date": "2026-12-03",
+      "tag": "Bản cập nhật mới",
+      "tagColor": "emerald",
+      "summary": "[ Rg08 ]",
+      "details": [
+        "+Thêm cơ chế login với trường hợp bảo trì để tránh ăn ban ip",
+        "+Phát triển tab Event (bỏ Ev-2k) > cần tự test thêm",
+        "+Nâng cấp event 2k và 40npc",
+        "+Sửa lần 2: tăng ram khi bật lần đầu",
+        "+Thử nghiệm : cho phép triệu gọi phong turn đầu (khi chọn triệu gọi địa turn đầu)"
+      ]
+    },
+    {
       "id": "up-1796175478801",
       "version": "1.0.1-rg07",
       "title": "1.0.1-rg07",
@@ -153,5 +169,5 @@
   ],
   "serverStatus": "Máy chủ vận hành ổn định",
   "baselineVersion": "1.0.1-rf75",
-  "lastUpdated": "2026-12-02T01:38:30.833Z"
+  "lastUpdated": "2026-12-03T14:46:39.932Z"
 }
