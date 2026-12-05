@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.1-rg09",
-    "version_code":  205,
-    "release_date":  "2026-12-04",
+    "version":  "1.0.1-rg10",
+    "version_code":  206,
+    "release_date":  "2026-12-05",
     "description":  "Tạm chỉ cập nhật log tại nhóm chat zalo",
     "changelog":  [
                       "Tạm chỉ cập nhật log tại nhóm chat zalo"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg09/AllaAi-1.0.1-rg09-win-x64.zip",
-    "sha256":  "FAC67405181CAA4500FEA8D45AFD4B5F261374748578251F4311593AD5BF69AE"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg10/AllaAi-1.0.1-rg10-win-x64.zip",
+    "sha256":  "7F71E84326A8E2620C529DD9CC593458F32E7721C4AE566DEB61A56A48EF7230"
 }
