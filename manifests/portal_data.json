@@ -1,6 +1,21 @@
 {
   "updates": [
     {
+      "id": "up-1796623298315",
+      "version": "[ Rg10 ] ",
+      "title": "[ Rg10 ] ",
+      "date": "2026-12-07",
+      "tag": "Bản cập nhật mới",
+      "tagColor": "emerald",
+      "summary": "[ Rg10 ] ",
+      "details": [
+        "+Cập nhật đổi quà sự kiện (hình ảnh)",
+        "+Cập nhật nút tất cả: đổi quà / đánh boss đoàn 1 lần",
+        "+Thêm tiện ích : đối thoại chuyển sinh",
+        "+Đưa tab trạng thái thành tab lớn hơn chứ ko còn giữ ở thùng đồ"
+      ]
+    },
+    {
       "id": "up-1796623199036",
       "version": "[ Rg09 ]",
       "title": "[ Rg09 ]",
@@ -185,5 +200,5 @@
   ],
   "serverStatus": "Máy chủ vận hành ổn định",
   "baselineVersion": "1.0.1-rf75",
-  "lastUpdated": "2026-12-07T06:00:15.215Z"
+  "lastUpdated": "2026-12-07T06:02:00.544Z"
 }
