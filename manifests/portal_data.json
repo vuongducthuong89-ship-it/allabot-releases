@@ -1,6 +1,22 @@
 {
   "updates": [
     {
+      "id": "up-1796623199036",
+      "version": "[ Rg09 ]",
+      "title": "[ Rg09 ]",
+      "date": "2026-12-07",
+      "tag": "Bản cập nhật mới",
+      "tagColor": "emerald",
+      "summary": "[ Rg09 ]",
+      "details": [
+        "+Chỉnh lại ram",
+        "+Cập nhật web remote",
+        "+Đồng bộ ưu tiên skill v2 giống với v1",
+        "Việc tinh chỉnh ram tốn công sức gấp đôi chỉnh sửa chế độ AI, mà chưa chắc thành công, nên đây cũng coi là 1 bản cập nhật lớn",
+        "Bản này vẫn là 1 bản test thêm - chưa khẳng định độ ổn định, khuyến nghị vẫn là bản 06"
+      ]
+    },
+    {
       "id": "up-1796309150495",
       "version": "[ Rg08 ]",
       "title": "[ Rg08 ]",
@@ -169,5 +185,5 @@
   ],
   "serverStatus": "Máy chủ vận hành ổn định",
   "baselineVersion": "1.0.1-rf75",
-  "lastUpdated": "2026-12-03T14:46:39.932Z"
+  "lastUpdated": "2026-12-07T06:00:15.215Z"
 }
