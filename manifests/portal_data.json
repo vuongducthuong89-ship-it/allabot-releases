@@ -1,6 +1,18 @@
 {
   "updates": [
     {
+      "id": "up-1796623329147",
+      "version": "[ Rg11 ]",
+      "title": "[ Rg11 ]",
+      "date": "2026-12-07",
+      "tag": "Bản cập nhật mới",
+      "tagColor": "emerald",
+      "summary": "[ Rg11 ]",
+      "details": [
+        "+Thêm Map in game"
+      ]
+    },
+    {
       "id": "up-1796623298315",
       "version": "[ Rg10 ] ",
       "title": "[ Rg10 ] ",
@@ -200,5 +212,5 @@
   ],
   "serverStatus": "Máy chủ vận hành ổn định",
   "baselineVersion": "1.0.1-rf75",
-  "lastUpdated": "2026-12-07T06:02:00.544Z"
+  "lastUpdated": "2026-12-07T06:02:40.380Z"
 }
