@@ -1,6 +1,24 @@
 {
   "updates": [
     {
+      "id": "up-1796778508977",
+      "version": "[ rg13 ] ",
+      "title": "[ rg13 ] ",
+      "date": "2026-12-09",
+      "tag": "Bản cập nhật mới",
+      "tagColor": "emerald",
+      "summary": "[ rg13 ] ",
+      "details": [
+        "[ rg13 ] ko auto update - đây là bản test ",
+        "+lỗi pt giả lập train chạy trốn (sửa)",
+        "+chuyển các luồng đi mua hp sp thành mua bù (sửa)",
+        "+rà soát lại tính năng tháo, mặc đồ, char và pet, pet không mang đặc thù  (sửa)",
+        "+rà soát lại 40npc (chưa test)",
+        "+soi pet (chưa sửa/ đụng ui - khó)",
+        "+Nâng cấp map thực"
+      ]
+    },
+    {
       "id": "up-1796623329147",
       "version": "[ Rg11 ]",
       "title": "[ Rg11 ]",
@@ -212,5 +230,5 @@
   ],
   "serverStatus": "Máy chủ vận hành ổn định",
   "baselineVersion": "1.0.1-rf75",
-  "lastUpdated": "2026-12-07T06:02:40.380Z"
+  "lastUpdated": "2026-12-09T01:08:47.474Z"
 }
