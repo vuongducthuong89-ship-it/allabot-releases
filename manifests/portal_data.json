@@ -1,6 +1,24 @@
 {
   "updates": [
     {
+      "id": "up-1797226301815",
+      "version": "[ Rg19 ]",
+      "title": "[ Rg19 ]",
+      "date": "2026-12-14",
+      "tag": "Bản cập nhật mới",
+      "tagColor": "emerald",
+      "summary": "[ Rg19 ]",
+      "details": [
+        "-Tab đặc biệt: di chuyển bản đồ thực vào tab này + thêm tính năng mới cho tab ĐB để người dùng thử nghiệm (ko báo lỗi tính năng mới)",
+        "-Chế độ AI: Vấn đề ko hồi sinh hay giải trừ bất hợp lý với nhiều người dùng là có thật > sửa lại: luôn ưu tiên hồi sinh. ",
+        "-Loại bỏ nhiều kỹ năng khỏi chế độ AI như hỏa tiễn ném đá, bỏ cả cây tinh tuyền phong (cần test thêm)",
+        "-Sửa boss Đoàn: reset log dame boss đoàn vào 0h",
+        "*Lưu ý nhỏ",
+        "-Sever tự mở khóa tab ĐB với 2 tiêu chí: dky gói 3 tháng trở lên và sử dụng thường xuyên",
+        "-Chức năng gia hạn tự động ở bot có thể delay 1-2h tùy agent truy vấn số dư được không"
+      ]
+    },
+    {
       "id": "up-1797226264023",
       "version": "[ Rg14 ]",
       "title": "[ Rg14 ]",
@@ -253,5 +271,5 @@
   ],
   "serverStatus": "Máy chủ vận hành ổn định",
   "baselineVersion": "1.0.1-rf75",
-  "lastUpdated": "2026-12-14T05:31:15.415Z"
+  "lastUpdated": "2026-12-14T05:32:03.803Z"
 }
