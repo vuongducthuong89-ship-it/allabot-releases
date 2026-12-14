@@ -1,6 +1,29 @@
 {
   "updates": [
     {
+      "id": "up-1797226264023",
+      "version": "[ Rg14 ]",
+      "title": "[ Rg14 ]",
+      "date": "2026-12-14",
+      "tag": "Bản cập nhật mới",
+      "tagColor": "emerald",
+      "summary": "[ Rg14 ]",
+      "details": [
+        " thử nghiệm",
+        "+cập nhật sự kiện mới",
+        "+thêm đổi 8 bộ thẻ",
+        "+thêm nút Bộ thẻ",
+        "+sửa telegram boss đoàn",
+        "+tick rương tàng long giờ sẽ bấm 1 cho 5 acc",
+        "+thêm thời trang cho log chiến đấu",
+        "+sửa lỗi nhỏ map bản đồ thực",
+        "+cập nhật tăng skill",
+        "+sửa lỗi chuẩn bị item trong nhiệm vụ ingame",
+        "+chuyển mua hp sp thành mua bù ở hầu hết các luồng",
+        "+sửa skill và pet 40npc"
+      ]
+    },
+    {
       "id": "up-1796778508977",
       "version": "[ rg13 ] ",
       "title": "[ rg13 ] ",
@@ -230,5 +253,5 @@
   ],
   "serverStatus": "Máy chủ vận hành ổn định",
   "baselineVersion": "1.0.1-rf75",
-  "lastUpdated": "2026-12-09T01:08:47.474Z"
+  "lastUpdated": "2026-12-14T05:31:15.415Z"
 }
