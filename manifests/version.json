@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.1-rg22",
-    "version_code":  220,
+    "version":  "1.0.1-rg23",
+    "version_code":  221,
     "release_date":  "2026-12-17",
-    "description":  "AllaAi 1.0.1-rg22 (Seq 220)",
+    "description":  "AllaAi 1.0.1-rg23 (Seq 221)",
     "changelog":  [
-                      "AllaAi 1.0.1-rg22 (Seq 220)"
+                      "AllaAi 1.0.1-rg23 (Seq 221)"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg22/AllaAi-1.0.1-rg22-win-x64.zip",
-    "sha256":  "2ED80FCD9078B266E430F2149FFC311E467A1CCF964360C080B796B8B295EAA1"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg23/AllaAi-1.0.1-rg23-win-x64.zip",
+    "sha256":  "E9A07599AAD63BB6EAEF50B68CC25F09CB7AE09D7EEF3848B1BE3CFBD138D105"
 }
