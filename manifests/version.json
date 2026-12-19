@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.1-rg28",
-    "version_code":  224,
+    "version":  "1.0.1-rg29",
+    "version_code":  225,
     "release_date":  "2026-12-19",
-    "description":  "AllaAi 1.0.1-rg28 (Seq 224)",
+    "description":  "AllaAi 1.0.1-rg29 (Seq 225)",
     "changelog":  [
-                      "AllaAi 1.0.1-rg28 (Seq 224)"
+                      "AllaAi 1.0.1-rg29 (Seq 225)"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg28/AllaAi-1.0.1-rg28-win-x64.zip",
-    "sha256":  "A493D692C4B6110B878861BA89647C5104320BCDE6CB302889F8B7627E8C2269"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg29/AllaAi-1.0.1-rg29-win-x64.zip",
+    "sha256":  "6B72B60847EA7E25DF5B8853B744D8A9128A82FF16A65A3E13521150EADB056A"
 }
