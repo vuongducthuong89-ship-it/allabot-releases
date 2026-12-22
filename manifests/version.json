@@ -1,11 +1,13 @@
 {
-    "version":  "1.0.1-rg33",
-    "version_code":  229,
-    "release_date":  "2026-12-21",
-    "description":  "AllaAi 1.0.1-rg33 (Seq 229)",
+    "version":  "1.0.1-rg34",
+    "version_code":  230,
+    "release_date":  "2026-12-22",
+    "description":  "AllaAi 1.0.1-rg34 (Seq 230): Sua man hinh den Low-RAM/Tray \u0026 bao ve module Tai sinh on-demand",
     "changelog":  [
-                      "AllaAi 1.0.1-rg33 (Seq 229)"
+                      "Khac phuc man hinh den 1-5s khi an/mo khay o che do Low RAM tat GPU",
+                      "Bao ve module Tai sinh (premium.rebirth) on-demand qua server",
+                      "Tong hop ban sua loi \u0026 nang cap rg34"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg33/AllaAi-1.0.1-rg33-win-x64.zip",
-    "sha256":  "EA3374CF16A46E39D46221A90F734BD5A56422CA7A29F4A44E7A41DCF9F804BE"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg34/AllaAi-1.0.1-rg34-win-x64.zip",
+    "sha256":  "064CD4DD6AEF3500D013F88C2E9C3BD3C80DDC2A2BA197D08C1A89DA31C2EE94"
 }
