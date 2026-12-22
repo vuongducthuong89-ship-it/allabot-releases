@@ -1,11 +1,14 @@
 {
-    "version":  "1.0.1-rg33",
-    "version_code":  229,
-    "release_date":  "2026-12-21",
-    "description":  "AllaAi 1.0.1-rg33 (Seq 229)",
+    "version":  "1.0.1-rg34c",
+    "version_code":  232,
+    "release_date":  "2026-12-22",
+    "description":  "AllaAi 1.0.1-rg34c (Seq 232): Bo sung grace 650ms cho Leader vao tran doi 0x0B/0005, huy auto-flee khi dong doi vao muon va nhan dien dung nguoi choi lat hang 1",
     "changelog":  [
-                      "AllaAi 1.0.1-rg33 (Seq 229)"
+                      "Bo sung thoi gian cho (grace 650ms) cho Leader khi vao tran truoc trong luc goi 0x0B/0005 cua dong doi dang toi",
+                      "Tu dong huy co ep chay neu nhan duoc 0x0B/0005 xac nhan dong doi vao tran muon va reset khi ket thuc tran",
+                      "Sua ParseBattleNpcRoster nhan dien dung nguoi choi phe minh o hang 1 (flipped row) vao BattleAllies",
+                      "Giu nguyen tat ca cai tien rg34/rg34b (Low-RAM/Tray, bao ve module Tai sinh on-demand \u0026 ep ra do doi 1 minh)"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg33/AllaAi-1.0.1-rg33-win-x64.zip",
-    "sha256":  "EA3374CF16A46E39D46221A90F734BD5A56422CA7A29F4A44E7A41DCF9F804BE"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg34c/AllaAi-1.0.1-rg34c-win-x64.zip",
+    "sha256":  "7D12A0901AFEEA5D8FA3A031626E424B2ADC7A27230DB0C5629E5775AC4D98AB"
 }
