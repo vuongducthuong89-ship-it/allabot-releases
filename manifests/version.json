@@ -1,13 +1,11 @@
 {
-    "version":  "1.0.1-rg34b",
-    "version_code":  231,
-    "release_date":  "2026-12-22",
-    "description":  "AllaAi 1.0.1-rg34b (Seq 231): Cap nhat xac thuc thanh vien doi train (ep ra do ngay khi team 1 minh \u0026 reset dem dong doi dau tran)",
+    "version":  "1.0.1-rg33",
+    "version_code":  229,
+    "release_date":  "2026-12-21",
+    "description":  "AllaAi 1.0.1-rg33 (Seq 229)",
     "changelog":  [
-                      "Sua xac thuc thanh vien doi train: ep ra do ngay khi tran thuc te chi co 1 minh Leader va xoa sach roster ca 5 slot",
-                      "Reset dem thanh vien than thien dau moi tran de khong giu so 5 cu tu tran truoc",
-                      "Giu nguyen tat ca cai tien rg34 (Low-RAM/Tray \u0026 bao ve module Tai sinh on-demand)"
+                      "AllaAi 1.0.1-rg33 (Seq 229)"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg34b/AllaAi-1.0.1-rg34b-win-x64.zip",
-    "sha256":  "4F89304DF4936AEC2CF76AEB25DB40B1197484A66FE54FC0418C9023BB9D6ABE"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg33/AllaAi-1.0.1-rg33-win-x64.zip",
+    "sha256":  "EA3374CF16A46E39D46221A90F734BD5A56422CA7A29F4A44E7A41DCF9F804BE"
 }
