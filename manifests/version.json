@@ -1,14 +1,14 @@
 {
-    "version":  "1.0.1-rg34c",
-    "version_code":  232,
-    "release_date":  "2026-12-22",
-    "description":  "AllaAi 1.0.1-rg34c (Seq 232): Bo sung grace 650ms cho Leader vao tran doi 0x0B/0005, huy auto-flee khi dong doi vao muon va nhan dien dung nguoi choi lat hang 1",
+    "version":  "1.0.1-rg35",
+    "version_code":  233,
+    "release_date":  "2026-12-24",
+    "description":  "AllaAi 1.0.1-rg35 (Seq 233): Tai sinh farm item 59841 dung skill Train toan team, sua chuan Q1/Q2/Q3/Dich Tien va them 3 script AutoQuest Tai sinh",
     "changelog":  [
-                      "Bo sung thoi gian cho (grace 650ms) cho Leader khi vao tran truoc trong luc goi 0x0B/0005 cua dong doi dang toi",
-                      "Tu dong huy co ep chay neu nhan duoc 0x0B/0005 xac nhan dong doi vao tran muon va reset khi ket thuc tran",
-                      "Sua ParseBattleNpcRoster nhan dien dung nguoi choi phe minh o hang 1 (flipped row) vao BattleAllies",
-                      "Giu nguyen tat ca cai tien rg34/rg34b (Low-RAM/Tray, bao ve module Tai sinh on-demand \u0026 ep ra do doi 1 minh)"
+                      "Tai sinh: Chuyen toan team sang skill Train khi farm item 59841 (giu nguyen cau hinh Train tung acc) va tu tra ve AI/che do cu sau khi farm",
+                      "Sua chuan chuoi Tai sinh theo du lieu game: Q1 (Thien Ac Phan Tranh), Q2 (Keu Ngay Goi Dem \u0026 nut Chuan bi toi cua 59841), Q3 (Hanh Trinh Mao Hiem) va Q nghe Dich Tien",
+                      "Mo rong AutoQuest (equip_item, restore_body, combat_mode, farm_honeybee) va them 3 script Tai sinh trong Config/AutoQuest/Scripts/",
+                      "Giu nguyen tat ca cai tien rg34/rg34b/rg34c (Low-RAM/Tray, bao ve module Tai sinh on-demand, ep ra do doi 1 minh \u0026 grace 650ms)"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg34c/AllaAi-1.0.1-rg34c-win-x64.zip",
-    "sha256":  "7D12A0901AFEEA5D8FA3A031626E424B2ADC7A27230DB0C5629E5775AC4D98AB"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg35/AllaAi-1.0.1-rg35-win-x64.zip",
+    "sha256":  "2FFB80C0BAAF8C83BB1F06E98B878480A1D2A7F3660E710C55C51083EE9B98A7"
 }
