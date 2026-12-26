@@ -1,16 +1,15 @@
 {
-    "version":  "1.0.1-rg37",
-    "version_code":  236,
+    "version":  "1.0.1-rg38",
+    "version_code":  237,
     "release_date":  "2026-12-26",
-    "description":  "AllaAi 1.0.1-rg37 (Seq 236): Sua tick can phu (\u003c60p), sua nhan qua 40NPC, nang cap vut do tay, nang cap tu mua HP/SP chuan ==0 \u0026 NPC12, nang cap hen gio rieng tung acc, them che do Auto (Premium)",
+    "description":  "AllaAi 1.0.1-rg38 (Seq 237): Sua loi khong luu config che do Auto, them hen gio khi train Di Gioi, cap nhat hieu ung hoa \u0026 logic skill tai sinh, chan Bang Phong \u003c Lv 130 \u0026 uu tien Giai Thuat 11031, them flow Boss TG CKTL",
     "changelog":  [
-                      "Sua tick chon can phu Di Gioi Ho Phu (\u003c 60 phut, hien thi trang thai cho khi con \u003e= 60 phut)",
-                      "Sua tu dong nhan qua 40NPC (thu lai 1 lan cho cac slot loi, bao toan trang thai Auto qua snapshot)",
-                      "Nang cap tinh nang vut do bang tay (sua nut Vut item ngay va dong bo hang doi bao ho tui do)",
-                      "Nang cap tu mua HP/SP chuan nguong == 0, tuong tac NPC 12 (12992) kieu PimBot, bo fallback index 1 va tien kiem truoc khi roi doi",
-                      "Nang cap toan dien Hen gio rieng tung Acc (co lap quyen so huu, cho thanh vien, auto-flee di chuyen an toan, hang doi 45p)",
-                      "[Premium] Them moi che do Auto (rut gon thanh che do AI/Pet/Auto/Cai, popup thiet lap 5 slot \u0026 danh gia team/bai farm)"
+                      "Sua loi khong luu config che do Auto (dong bo SaveConfigExplicitly cho tick Auto, cai dat 5 slot \u0026 chon bai train)",
+                      "Them kha nang thuc hien hen gio khi train Di Gioi 49942 (co che dung an toan, di chuyen nhiem vu \u0026 quay lai dung kenh/cap quai Di Gioi)",
+                      "Cap nhat hieu ung hoa cho skill Tai Sinh (BattleEffects.dat \u0026 BattleSkillFxCatalog/StageView)",
+                      "Cap nhat logic skill Tai Sinh \u0026 AI chien dau (uu tien skill Tai Sinh cho char INT \u003e ATK, chan Bang Phong \u003c Lv 130, uu tien Giai Thuat 11031 \u003e Trang Giai 11025)",
+                      "Bo sung flow Boss TG (Can Khon Thien Loi + Ket Gioi + bom SP)"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg37/AllaAi-1.0.1-rg37-win-x64.zip",
-    "sha256":  "B3C478F8061BEFCF01CAFB43276827BC56D46090D4F10D49E6F57D380464893E"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg38/AllaAi-1.0.1-rg38-win-x64.zip",
+    "sha256":  "447287DF2F063A11C3D46C5FAB00AFC3CBC161EB41CF006D92CE9483CB025FFA"
 }
