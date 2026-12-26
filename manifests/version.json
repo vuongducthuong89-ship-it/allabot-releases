@@ -1,15 +1,16 @@
 {
-    "version":  "1.0.1-rg36",
-    "version_code":  235,
-    "release_date":  "2026-12-25",
-    "description":  "AllaAi 1.0.1-rg36 (Seq 235): Them server Truong Giac - New, nang cap thung do \u0026 trang bi thu cong, uu tien an SP, toi uu RAM Gen2/LOH, cai tien tab Tai sinh \u0026 luong warp cong Nhat Nguyet, refactor UI \u0026 Equipment",
+    "version":  "1.0.1-rg37",
+    "version_code":  236,
+    "release_date":  "2026-12-26",
+    "description":  "AllaAi 1.0.1-rg37 (Seq 236): Sua tick can phu (\u003c60p), sua nhan qua 40NPC, nang cap vut do tay, nang cap tu mua HP/SP chuan ==0 \u0026 NPC12, nang cap hen gio rieng tung acc, them che do Auto (Premium)",
     "changelog":  [
-                      "Them server moi Truong Giac - New (103.82.28.196:6614, ServerId=23, Index=21) dong bo tren AllaBotCS va cac ban Lite",
-                      "Nang cap thung do \u0026 trang bi thu cong (ManualEquipmentPolicy, xep hang tuan tu double-click/mac-thao, tu don ruong khi ranh)",
-                      "Toi uu uu tien an SP, giam loi RAM (LowRamModeManager compact Gen2/LOH khi PrivateMemory \u003e 280MB) \u0026 dong bo nhanh che do Train/AI",
-                      "Cai tien tab Tai sinh \u0026 luong warp cong (cau noi Nhat Nguyet Dien Dao 59841 tu roi doi \u0026 qua Thai Am Tinh Quan)",
-                      "Refactor UI \u0026 Equipment (tach AccountInventoryTableView, AccountAutomationSettingsView, AccountEventExchangeTab, AccountPartySidebar, GameState.Equipment.*)"
+                      "Sua tick chon can phu Di Gioi Ho Phu (\u003c 60 phut, hien thi trang thai cho khi con \u003e= 60 phut)",
+                      "Sua tu dong nhan qua 40NPC (thu lai 1 lan cho cac slot loi, bao toan trang thai Auto qua snapshot)",
+                      "Nang cap tinh nang vut do bang tay (sua nut Vut item ngay va dong bo hang doi bao ho tui do)",
+                      "Nang cap tu mua HP/SP chuan nguong == 0, tuong tac NPC 12 (12992) kieu PimBot, bo fallback index 1 va tien kiem truoc khi roi doi",
+                      "Nang cap toan dien Hen gio rieng tung Acc (co lap quyen so huu, cho thanh vien, auto-flee di chuyen an toan, hang doi 45p)",
+                      "[Premium] Them moi che do Auto (rut gon thanh che do AI/Pet/Auto/Cai, popup thiet lap 5 slot \u0026 danh gia team/bai farm)"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg36/AllaAi-1.0.1-rg36-win-x64.zip",
-    "sha256":  "36BC8618EFADDF685A1B11236B8BEA1AC3320A22E47FBEE2B11B70CFFBDCDBD0"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg37/AllaAi-1.0.1-rg37-win-x64.zip",
+    "sha256":  "B3C478F8061BEFCF01CAFB43276827BC56D46090D4F10D49E6F57D380464893E"
 }
