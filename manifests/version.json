@@ -1,15 +1,14 @@
 {
-    "version":  "1.0.1-rg38",
-    "version_code":  237,
-    "release_date":  "2026-12-26",
-    "description":  "AllaAi 1.0.1-rg38 (Seq 237): Sua loi khong luu config che do Auto, them hen gio khi train Di Gioi, cap nhat hieu ung hoa \u0026 logic skill tai sinh, chan Bang Phong \u003c Lv 130 \u0026 uu tien Giai Thuat 11031, them flow Boss TG CKTL",
+    "version":  "1.0.1-rg39",
+    "version_code":  238,
+    "release_date":  "2026-12-27",
+    "description":  "AllaAi 1.0.1-rg39 (Seq 238): Ho tro Phan than (Than Thuat 0x09) \u0026 Trieu Goi Thuy, toi uu Trang Giai 11025 Rect6, bao toan 1 HP cho 14054 \u0026 banner dame Boss TG CKTL, co lap lich trinh Di Gioi to doi \u0026 lich rieng",
     "changelog":  [
-                      "Sua loi khong luu config che do Auto (dong bo SaveConfigExplicitly cho tick Auto, cai dat 5 slot \u0026 chon bai train)",
-                      "Them kha nang thuc hien hen gio khi train Di Gioi 49942 (co che dung an toan, di chuyen nhiem vu \u0026 quay lai dung kenh/cap quai Di Gioi)",
-                      "Cap nhat hieu ung hoa cho skill Tai Sinh (BattleEffects.dat \u0026 BattleSkillFxCatalog/StageView)",
-                      "Cap nhat logic skill Tai Sinh \u0026 AI chien dau (uu tien skill Tai Sinh cho char INT \u003e ATK, chan Bang Phong \u003c Lv 130, uu tien Giai Thuat 11031 \u003e Trang Giai 11025)",
-                      "Bo sung flow Boss TG (Can Khon Thien Loi + Ket Gioi + bom SP)"
+                      "Ho tro Phan than (Than Thuat 0x09) \u0026 Trieu Goi Thuy trong tran dau, lenh team AllClone / SummonWater va bao ve trang thai HP Vo Tuong",
+                      "Toi uu giai thuat Trang Giai 11025 Rect6 (uu tien nhan vat khi bang diem \u0026 tranh trung reservation)",
+                      "Cap nhat Boss TG CKTL: giu toi thieu 1 HP khi tu phan sat thuong 14054 va them banner dame Boss TG tren ban do",
+                      "Co lap lich trinh Di Gioi to doi (49942): giu quyen dan duong den khi ve 12003, keo member qua cong, tat can phu ca nhan \u0026 tranh deadlock lich rieng"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg38/AllaAi-1.0.1-rg38-win-x64.zip",
-    "sha256":  "447287DF2F063A11C3D46C5FAB00AFC3CBC161EB41CF006D92CE9483CB025FFA"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39/AllaAi-1.0.1-rg39-win-x64.zip",
+    "sha256":  "C2836065157FA8F3A95674EA499CCE3C4941F48D3413B84061C8114088AB34F1"
 }
