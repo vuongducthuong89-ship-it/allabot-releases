@@ -1,14 +1,13 @@
 {
-    "version":  "1.0.1-rg39b",
-    "version_code":  239,
+    "version":  "1.0.1-rg39c",
+    "version_code":  240,
     "release_date":  "2026-12-27",
-    "description":  "AllaAi 1.0.1-rg39b (Seq 239): Hotfix luu config subteam Premium (LiteFleet \u0026 JoinBattleTrain) o Low RAM/SaveConfigAs, bao toan ID Vo tuong 40NPC/Daily/Boss TG khi offline, Event 2K (12922, thay do, bo tick thay do), allkg Turn 2+ \u0026 dung train rung an toan",
+    "description":  "AllaAi 1.0.1-rg39c (Seq 240): Nang cap Lich Tu Dong Toan Team (Nhiệm vụ ngày rollback/requeue, defer member ban/reconnect, huy task le \u0026 khong return som TargetSlotIndex), bao ve vut vat pham dac biet co co tuong minh AutoDrop/BtnDropNow (vd 23028), cung toan bo hotfix rg39b",
     "changelog":  [
-                      "Hotfix Premium LiteFleet \u0026 JoinBattleTrain: giu du [LiteSlot1..N] khi xa Low RAM / SaveConfigAs va luu config JoinBattleTrain dung khi tat/bat bot",
-                      "Bao toan ID Vo tuong 40NPC / Lich Daily / Boss TG khi offline (khong ghi de ve 0)",
-                      "Hotfix Event 2K: tranh ket/dis tai Thong Dao 12922, gioi han timeout thay do va luu trang thai bo tick Thay do",
-                      "Sua hoi quy allkg Turn 2+ va bao ve dung Train rung an toan (khong dis / khong bay ve 12001/12003 sau khi dung thu cong)"
+                      "Nang cap Lich Tu Dong Toan Team (Nhiem vu ngay): hoan tac \u0026 xep lai khi that bai trong gioi han retry/deadline, hoan chay khi thanh vien ban/auto-reconnect, huy task le truoc khi chay toan team \u0026 khong return som o TargetSlotIndex",
+                      "Bao ve vut vat pham dac biet (vd Ngoc Boi Man 23028): chi cho phep vut qua AutoDrop/BtnDropNow khi co co tuong minh cua nguoi dung va slot da xac thuc, van khoa cung vat pham gia tri cao",
+                      "Bao gom toan bo hotfix rg39b: luu config Premium LiteFleet/JoinBattleTrain, bao toan ID Vo tuong 40NPC/Daily/Boss TG, Event 2K (12922/thay do), allkg Turn 2+ \u0026 dung train rung an toan"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39b/AllaAi-1.0.1-rg39b-win-x64.zip",
-    "sha256":  "CF695E522327577526D2379EA4D0EC13107F3230F7D9C069035B30A8E293608C"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39c/AllaAi-1.0.1-rg39c-win-x64.zip",
+    "sha256":  "968962C022B5249B10EBCA034DAED81CE746A084A345F9F4012AD205EF97CAD4"
 }
