@@ -1,14 +1,13 @@
 {
-    "version":  "1.0.1-rg39h",
-    "version_code":  243,
+    "version":  "1.0.1-rg39i",
+    "version_code":  244,
     "release_date":  "2026-12-28",
-    "description":  "AllaAi 1.0.1-rg39h (Seq 243): Nang cap lap kenh toan doi (danh gia kenh khong lac quan \u0026 xac nhan ACK server), chan Giai Kinh (10014) \u0026 Giai Ket Gioi (10009) khoi AI, mo rong TelegramBot (tra cuu lv/exp/tien/tran/item/log/boss \u0026 gpt-6-luna), va gia co che do Auto train",
+    "description":  "AllaAi 1.0.1-rg39i (Seq 244): Fix lap kenh bo qua ghost MapEntity bang/xa hoi (MapId=0) va xoa SceneRosterEntityIds cu khi server day doi kenh am tham cung map, tren nen rg39h",
     "changelog":  [
-                      "Nang cap lap kenh toan doi: cross-check du lieu kenh server, tu choi kenh thieu cho hoac thieu xac minh, va doi ACK doi kenh thuc te tu server",
-                      "AI chien dau: loai bo Giai Kinh (10014) va Giai Ket Gioi (10009) khoi AI, giu uu tien Giai Thuat/Tan Bang truoc Bang Phong",
-                      "TelegramBot \u0026 AI Agent: bo sung lenh/hoi dap /lv, /exp, /nvcon, /tien, /tran, /item, /log, /bossinfo, ho tro gpt-6-luna \u0026 FleetTelegramBotService",
-                      "Che do Auto train: co lap TemporaryAiCombatOverrideEnabled, uu tien co Auto trong BattleSkillConfigCodec, va dong bo danh gia map train khi reconnect"
+                      "Fix lap kenh toan doi: bo qua cac ghost MapEntity bang/xa hoi (MapId=0) khi dem nguoi la trong EvaluateStandingChannel",
+                      "Fix ParseEntitySceneState (0x0C): xoa danh sach SceneRosterEntityIds cu khi server am tham doi kenh tren cung mot map",
+                      "Bao toan toan bo nang cap rg39h: Chan Giai Kinh (10014)/10009 khoi AI, mo rong TelegramBot, va gia co che do Auto train"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39h/AllaAi-1.0.1-rg39h-win-x64.zip",
-    "sha256":  "798C901A90C721E3D13B96224C2FBAA85A739783D8149443BCF4539EE5B576CE"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39i/AllaAi-1.0.1-rg39i-win-x64.zip",
+    "sha256":  "DF696987FE488728C69638968425D89EF4C9147857B3AF9575799B997EAA7062"
 }
