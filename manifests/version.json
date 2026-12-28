@@ -1,13 +1,14 @@
 {
-    "version":  "1.0.1-rg39e",
-    "version_code":  242,
+    "version":  "1.0.1-rg39h",
+    "version_code":  243,
     "release_date":  "2026-12-28",
-    "description":  "AllaAi 1.0.1-rg39e (Seq 242): Fix nap lai kenh khi chuyen canh (giu danh sach kenh da bat \u0026 yeu cau 0x07), nang cap chon kenh Di Gioi toan doi (tru quan ta, an kenh hien tai, thoat nhanh 15s \u0026 phuc hoi kenh train), cung toan bo tinh nang rg39d (Ghi de nang cao, Lap kenh 1 click, Ban do Acc An Toan)",
+    "description":  "AllaAi 1.0.1-rg39h (Seq 243): Nang cap lap kenh toan doi (danh gia kenh khong lac quan \u0026 xac nhan ACK server), chan Giai Kinh (10014) \u0026 Giai Ket Gioi (10009) khoi AI, mo rong TelegramBot (tra cuu lv/exp/tien/tran/item/log/boss \u0026 gpt-6-luna), va gia co che do Auto train",
     "changelog":  [
-                      "Fix nap lai kenh khi chuyen canh: giu danh sach kenh da bat trong cung scene, chi reset khi doi scene that va chu dong yeu cau server gui danh sach kenh (0x07) khi rong",
-                      "Nang cap chon kenh Di Gioi toan doi: tru so nguoi quan ta, ho tro kenh hien tai bi an khoi AvailableChannels, thoat nhanh 15s khi mac ket va phuc hoi dung kenh train cu sau warp",
-                      "Bao toan toan bo tinh nang rg39d: Cap nhat khong can tat bot (Ghi de nang cao), Lap kenh 1 click toan doi, va Ban do Acc An Toan (ho tro 2 team train lap kenh trong 1 map)"
+                      "Nang cap lap kenh toan doi: cross-check du lieu kenh server, tu choi kenh thieu cho hoac thieu xac minh, va doi ACK doi kenh thuc te tu server",
+                      "AI chien dau: loai bo Giai Kinh (10014) va Giai Ket Gioi (10009) khoi AI, giu uu tien Giai Thuat/Tan Bang truoc Bang Phong",
+                      "TelegramBot \u0026 AI Agent: bo sung lenh/hoi dap /lv, /exp, /nvcon, /tien, /tran, /item, /log, /bossinfo, ho tro gpt-6-luna \u0026 FleetTelegramBotService",
+                      "Che do Auto train: co lap TemporaryAiCombatOverrideEnabled, uu tien co Auto trong BattleSkillConfigCodec, va dong bo danh gia map train khi reconnect"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39e/AllaAi-1.0.1-rg39e-win-x64.zip",
-    "sha256":  "1446E9603239DC8B0C6651545A7266F85CE03B8D3AEC42EC72B2E5BB5EDDA923"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39h/AllaAi-1.0.1-rg39h-win-x64.zip",
+    "sha256":  "798C901A90C721E3D13B96224C2FBAA85A739783D8149443BCF4539EE5B576CE"
 }
