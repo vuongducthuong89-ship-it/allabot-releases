@@ -1,13 +1,14 @@
 {
-    "version":  "1.0.1-rg39i",
-    "version_code":  244,
+    "version":  "1.0.1-rg39k",
+    "version_code":  245,
     "release_date":  "2026-12-28",
-    "description":  "AllaAi 1.0.1-rg39i (Seq 244): Fix lap kenh bo qua ghost MapEntity bang/xa hoi (MapId=0) va xoa SceneRosterEntityIds cu khi server day doi kenh am tham cung map, tren nen rg39h",
+    "description":  "AllaAi 1.0.1-rg39k (Seq 245): Gia co RealPartySafetyCheck (mo Case 3 full-party train, xu ly thieu thanh vien ngoai bot \u0026 loai tru clone), bo sung guard forced-flee BattleSceneProtection, va fix Trolley Auto buff SP bo qua ban than/clone, tren nen rg39i",
     "changelog":  [
-                      "Fix lap kenh toan doi: bo qua cac ghost MapEntity bang/xa hoi (MapId=0) khi dem nguoi la trong EvaluateStandingChannel",
-                      "Fix ParseEntitySceneState (0x0C): xoa danh sach SceneRosterEntityIds cu khi server am tham doi kenh tren cung mot map",
-                      "Bao toan toan bo nang cap rg39h: Chan Giai Kinh (10014)/10009 khoi AI, mo rong TelegramBot, va gia co che do Auto train"
+                      "Gia co RealPartySafetyCheck: mo Case 3 full-party train, xu ly thieu thanh vien ngoai bot/gia lap va loai tru clone khoi dem nguoi trong tran",
+                      "BattleSceneProtection: bo sung guard forced-flee cho Solo schedule \u0026 tam dung GuildBoss, va ton trong foreground World Boss/Solo Di Gioi",
+                      "Fix AutoTrainDecisionEngine Trolley buff SP: bo qua tu buff SP cho ban than va clone, giu buff cho dong doi/pet va tu hoi HP",
+                      "Bao toan toan bo nang cap rg39i: Fix lap kenh bo qua ghost MapEntity (MapId=0) \u0026 xoa roster cu khi doi kenh am tham"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39i/AllaAi-1.0.1-rg39i-win-x64.zip",
-    "sha256":  "DF696987FE488728C69638968425D89EF4C9147857B3AF9575799B997EAA7062"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39k/AllaAi-1.0.1-rg39k-win-x64.zip",
+    "sha256":  "8C068A01C39B12A7F40476B369EF73205873E8850E946C9AE745838B69DC51B5"
 }
