@@ -44,6 +44,120 @@
                          "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg40/AllaAi-1.0.1-rg40-win-x64.zip",
                          "sha256":  "163CB93217A23A11AC7F0D9B71E683870E6502EE786727D40E94DA014D90D814",
                          "size_bytes":  158859227
+                     },
+                     {
+                         "version":  "1.0.1-rg38",
+                         "version_code":  237,
+                         "release_date":  "2026-12-26",
+                         "description":  "AllaAi 1.0.1-rg38 (Seq 237): Sua loi khong luu config che do Auto, them hen gio khi train Di Gioi, cap nhat hieu ung hoa \u0026 logic skill tai sinh, chan Bang Phong \u003c Lv 130 \u0026 uu tien Giai Thuat 11031, them flow Boss TG CKTL",
+                         "changelog":  [
+                                           "Sua loi khong luu config che do Auto (dong bo SaveConfigExplicitly cho tick Auto, cai dat 5 slot \u0026 chon bai train)",
+                                           "Them kha nang thuc hien hen gio khi train Di Gioi 49942 (co che dung an toan, di chuyen nhiem vu \u0026 quay lai dung kenh/cap quai Di Gioi)",
+                                           "Cap nhat hieu ung hoa cho skill Tai Sinh (BattleEffects.dat \u0026 BattleSkillFxCatalog/StageView)",
+                                           "Cap nhat logic skill Tai Sinh \u0026 AI chien dau (uu tien skill Tai Sinh cho char INT \u003e ATK, chan Bang Phong \u003c Lv 130, uu tien Giai Thuat 11031 \u003e Trang Giai 11025)",
+                                           "Bo sung flow Boss TG (Can Khon Thien Loi + Ket Gioi + bom SP)"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg38/AllaAi-1.0.1-rg38-win-x64.zip",
+                         "sha256":  "447287DF2F063A11C3D46C5FAB00AFC3CBC161EB41CF006D92CE9483CB025FFA",
+                         "size_bytes":  158691795
+                     },
+                     {
+                         "version":  "1.0.1-rg37",
+                         "version_code":  236,
+                         "release_date":  "2026-12-26",
+                         "description":  "AllaAi 1.0.1-rg37 (Seq 236): Sua tick can phu (\u003c60p), sua nhan qua 40NPC, nang cap vut do tay, nang cap tu mua HP/SP chuan ==0 \u0026 NPC12, nang cap hen gio rieng tung acc, them che do Auto (Premium)",
+                         "changelog":  [
+                                           "Sua tick chon can phu Di Gioi Ho Phu (\u003c 60 phut, hien thi trang thai cho khi con \u003e= 60 phut)",
+                                           "Sua tu dong nhan qua 40NPC (thu lai 1 lan cho cac slot loi, bao toan trang thai Auto qua snapshot)",
+                                           "Nang cap tinh nang vut do bang tay (sua nut Vut item ngay va dong bo hang doi bao ho tui do)",
+                                           "Nang cap tu mua HP/SP chuan nguong == 0, tuong tac NPC 12 (12992) kieu PimBot, bo fallback index 1 va tien kiem truoc khi roi doi",
+                                           "Nang cap toan dien Hen gio rieng tung Acc (co lap quyen so huu, cho thanh vien, auto-flee di chuyen an toan, hang doi 45p)"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg37/AllaAi-1.0.1-rg37-win-x64.zip",
+                         "sha256":  "B3C478F8061BEFCF01CAFB43276827BC56D46090D4F10D49E6F57D380464893E",
+                         "size_bytes":  157261751
+                     },
+                     {
+                         "version":  "1.0.1-rg36",
+                         "version_code":  235,
+                         "release_date":  "2026-12-25",
+                         "description":  "AllaAi 1.0.1-rg36 (Seq 235): Them server Truong Giac - New, nang cap thung do \u0026 trang bi thu cong, uu tien an SP, toi uu RAM Gen2/LOH, cai tien tab Tai sinh \u0026 luong warp cong Nhat Nguyet, refactor UI \u0026 Equipment",
+                         "changelog":  [
+                                           "Them server moi Truong Giac - New (103.82.28.196:6614, ServerId=23, Index=21) dong bo tren AllaBotCS va cac ban Lite",
+                                           "Nang cap thung do \u0026 trang bi thu cong (ManualEquipmentPolicy, xep hang tuan tu double-click/mac-thao, tu don ruong khi ranh)",
+                                           "Toi uu uu tien an SP, giam loi RAM (LowRamModeManager compact Gen2/LOH khi PrivateMemory \u003e 280MB) \u0026 dong bo nhanh che do Train/AI",
+                                           "Cai tien tab Tai sinh \u0026 luong warp cong (cau noi Nhat Nguyet Dien Dao 59841 tu roi doi \u0026 qua Thai Am Tinh Quan)",
+                                           "Refactor UI \u0026 Equipment (tach AccountInventoryTableView, AccountAutomationSettingsView, AccountEventExchangeTab, AccountPartySidebar, GameState.Equipment.*)"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg36/AllaAi-1.0.1-rg36-win-x64.zip",
+                         "sha256":  "36BC8618EFADDF685A1B11236B8BEA1AC3320A22E47FBEE2B11B70CFFBDCDBD0",
+                         "size_bytes":  157129695
+                     },
+                     {
+                         "version":  "1.0.1-rg35b",
+                         "version_code":  234,
+                         "release_date":  "2026-12-24",
+                         "description":  "AllaAi 1.0.1-rg35b (Seq 234): Tai sinh farm 59841 loc tran co Khon [27087], 11 skill uu tien, Thuy buff HP/SP cap cuu, cot TD/TA tren UI, sua script Q1/Xung Ba \u0026 bo 19737 khoi AutoDrop",
+                         "changelog":  [
+                                           "Tai sinh 59841: Tu loc tran chi danh khi co quai Khon [27087] (khong co se tu chay tron, pet phong ngu)",
+                                           "Tai sinh 59841: Uu tien 11 skill farm (Cuong Long -\u003e Tham Uyen) va he Thuy tu buff HP/SP cap cuu (\u003c35%/\u003c38%)",
+                                           "UI Tai sinh: Them cot dem Thai Duong (TD) / Thai Am (TA) tren bang 5 slot doi hinh va cap nhat bao cao chan doan",
+                                           "Sua script \u00274 - Tai Sinh 1 - Chuan bi toi cua 59841.ini\u0027 (gap Thai Duong Tinh Quan 59842 truoc Ngoc De 59301) va bo Ao Hien Dai [19737] khoi AutoDrop"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg35b/AllaAi-1.0.1-rg35b-win-x64.zip",
+                         "sha256":  "C5D4395C3FB03CA7C0C60449135CD5E7DD8DB3437D56D061085B07214D800AF7",
+                         "size_bytes":  157066537
+                     },
+                     {
+                         "version":  "1.0.1-rg35",
+                         "version_code":  233,
+                         "release_date":  "2026-12-24",
+                         "description":  "AllaAi 1.0.1-rg35 (Seq 233): Tai sinh farm item 59841 dung skill Train toan team, sua chuan Q1/Q2/Q3/Dich Tien va them 3 script AutoQuest Tai sinh",
+                         "changelog":  [
+                                           "Tai sinh: Chuyen toan team sang skill Train khi farm item 59841 (giu nguyen cau hinh Train tung acc) va tu tra ve AI/che do cu sau khi farm",
+                                           "Sua chuan chuoi Tai sinh theo du lieu game: Q1 (Thien Ac Phan Tranh), Q2 (Keu Ngay Goi Dem \u0026 nut Chuan bi toi cua 59841), Q3 (Hanh Trinh Mao Hiem) va Q nghe Dich Tien",
+                                           "Mo rong AutoQuest (equip_item, restore_body, combat_mode, farm_honeybee) va them 3 script Tai sinh trong Config/AutoQuest/Scripts/",
+                                           "Giu nguyen tat ca cai tien rg34/rg34b/rg34c (Low-RAM/Tray, bao ve module Tai sinh on-demand, ep ra do doi 1 minh \u0026 grace 650ms)"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg35/AllaAi-1.0.1-rg35-win-x64.zip",
+                         "sha256":  "2FFB80C0BAAF8C83BB1F06E98B878480A1D2A7F3660E710C55C51083EE9B98A7",
+                         "size_bytes":  157055395
+                     },
+                     {
+                         "version":  "1.0.1-rg33",
+                         "version_code":  229,
+                         "release_date":  "2026-12-21",
+                         "description":  "AllaAi 1.0.1-rg33 (Seq 229)",
+                         "changelog":  [
+                                           "AllaAi 1.0.1-rg33 (Seq 229)"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg33/AllaAi-1.0.1-rg33-win-x64.zip",
+                         "sha256":  "EA3374CF16A46E39D46221A90F734BD5A56422CA7A29F4A44E7A41DCF9F804BE",
+                         "size_bytes":  153124613
+                     },
+                     {
+                         "version":  "1.0.1-rg32",
+                         "version_code":  228,
+                         "release_date":  "2026-12-21",
+                         "description":  "AllaAi 1.0.1-rg32 (Seq 228)",
+                         "changelog":  [
+                                           "AllaAi 1.0.1-rg32 (Seq 228)"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg32/AllaAi-1.0.1-rg32-win-x64.zip",
+                         "sha256":  "7815B22E015428472191199700D51A15EE6F02958A80F1CB6B774BFFD3A9AF01",
+                         "size_bytes":  153124065
+                     },
+                     {
+                         "version":  "1.0.1-rg31",
+                         "version_code":  227,
+                         "release_date":  "2026-12-20",
+                         "description":  "AllaAi 1.0.1-rg31 (Seq 227)",
+                         "changelog":  [
+                                           "AllaAi 1.0.1-rg31 (Seq 227)"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg31/AllaAi-1.0.1-rg31-win-x64.zip",
+                         "sha256":  "6539A3FB9DEC54485FED297632297F5663389C55A63C9D14820F813D21016BBA",
+                         "size_bytes":  156563328
                      }
                  ]
 }
