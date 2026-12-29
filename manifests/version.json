@@ -1,14 +1,14 @@
 {
-    "version":  "1.0.1-rg39l",
-    "version_code":  246,
+    "version":  "1.0.1-rg40",
+    "version_code":  247,
     "release_date":  "2026-12-29",
-    "description":  "AllaAi 1.0.1-rg39l (Seq 246): Tach rieng settings \u0026 snapshot Event 2K/40NPC theo profile .ini tung team, sua thong ke EXP/phut \u0026 Tran/phut 10 phut gan nhat + dong bo EXP khi chet/len cap, va bo sung Auto xe keo 0 dame 5 tran lien tiep tam chuyen Dau vat tiet kiem SP, tren nen rg39k",
+    "description":  "AllaAi 1.0.1-rg40 (Seq 247): Flow Mo thanh 24/25/26/27, gia co RealPartySafetyCheck \u0026 phuc hoi PT thuc te (bo bypass FastTrain khi FA00 thieu nguoi, giu an toan JoinBattle \u0026 follower ngoai), phan bo slot ngoai team khong ghi de, va bao toan toan bo nang cap rg39l",
     "changelog":  [
-                      "Tach rieng settings va snapshot Event 2K/40NPC theo tung file .ini team (SaveConfigAs tu clone settings, doi team reload sach UI)",
-                      "Sua thong ke EXP/phut \u0026 Tran/phut cua so 10 phut gan nhat, dong bo EXP khi chet/len cap tranh tinh nham chet tut EXP thanh len cap",
-                      "Che do Auto (bai train rung): xe keo (Char/Pet) ra skill 3 nhung 0 dame 5 tran lien tiep se tam chuyen Dau vat (10000) tiet kiem SP, co van an toan Turn \u003e= 2 con \u003e= 2 quai bat lai skill 3",
-                      "Bao toan toan bo nang cap rg39k: Gia co RealPartySafetyCheck, guard forced-flee BattleSceneProtection va fix Trolley Auto buff SP"
+                      "Bo sung Flow Mo thanh 24/25/26/27 (10 thanh vung 24, 25, 26, 27 chi warp cong, keo party theo va dang ky MobileRemote)",
+                      "Gia co RealPartySafetyCheck \u0026 phuc hoi PT thuc te: bo bypass FastTrain khi roster FA00 xac thuc thieu nguoi, giu an toan JoinBattle va follower theo chu PT ngoai",
+                      "Dong bo phuc hoi PT qua _partyTravelGate \u0026 BattleAllies/IsAuthoritativePlayer (loai tru clone), tranh mat luot giua tran va ve map train an toan",
+                      "Sua chia slot ngoai team (SelectOutsiderPartyRowSlot) khong ghi de nguoi ngoai khac va bo sung lenh remote allphanthan, bao toan toan bo rg39l"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39l/AllaAi-1.0.1-rg39l-win-x64.zip",
-    "sha256":  "1F5A87DBA22B13424354EE2B19B5791BE8DEC3480DEDF3A34CE72BA339314EC0"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg40/AllaAi-1.0.1-rg40-win-x64.zip",
+    "sha256":  "163CB93217A23A11AC7F0D9B71E683870E6502EE786727D40E94DA014D90D814"
 }
