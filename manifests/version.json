@@ -1,14 +1,166 @@
 {
-    "version":  "1.0.1-rg40",
-    "version_code":  247,
+    "version":  "1.0.1-rg41",
+    "version_code":  248,
     "release_date":  "2026-12-29",
-    "description":  "AllaAi 1.0.1-rg40 (Seq 247): Flow Mo thanh 24/25/26/27, gia co RealPartySafetyCheck \u0026 phuc hoi PT thuc te (bo bypass FastTrain khi FA00 thieu nguoi, giu an toan JoinBattle \u0026 follower ngoai), phan bo slot ngoai team khong ghi de, va bao toan toan bo nang cap rg39l",
+    "description":  "AllaAi 1.0.1-rg41 (Seq 248): Chon tai \u0026 ghi de truc tiep trong 10 phien ban gan nhat (tu don tep thua khi ha ban), nang cap toan dien Map Popup In-Game (P1-P6: DrawingVisual + Culling, multi-pet, chat bubble, WASD, SFX, 10 overlay, tien canh \u0026 thoi tiet), dong bo Web Remote v1.3.0 (W1-W3), va bao toan toan bo rg40",
     "changelog":  [
-                      "Bo sung Flow Mo thanh 24/25/26/27 (10 thanh vung 24, 25, 26, 27 chi warp cong, keo party theo va dang ky MobileRemote)",
-                      "Gia co RealPartySafetyCheck \u0026 phuc hoi PT thuc te: bo bypass FastTrain khi roster FA00 xac thuc thieu nguoi, giu an toan JoinBattle va follower theo chu PT ngoai",
-                      "Dong bo phuc hoi PT qua _partyTravelGate \u0026 BattleAllies/IsAuthoritativePlayer (loai tru clone), tranh mat luot giua tran va ve map train an toan",
-                      "Sua chia slot ngoai team (SelectOutsiderPartyRowSlot) khong ghi de nguoi ngoai khac va bo sung lenh remote allphanthan, bao toan toan bo rg39l"
+                      "Cap nhat da phien ban: chon tai / ghi de trong 10 ban gan nhat ngay tai cua so Kiem tra cap nhat; tu don tep quan ly thua khi ha ban, giu nguyen config va sua loi retry SHA-256",
+                      "Nang cap Map Popup In-Game P1-P3: DrawingVisual + Viewport Culling giam RAM/CPU, cuoi ngua/danh hieu/tu the nguoi khac, multi-pet di theo, bong bong chat, WASD/giu chuot muot \u0026 SFX da kenh on-demand (SfxIndex.dat)",
+                      "Nang cap Map Popup In-Game P4-P6: bo sung 10 overlay ingame (Bag/Skill/Pet/Forge/Mall/Friend/Compound/CollectBook/MountTitle/Setting), tien canh che khuat (PropIndex.dat + TextureSize.dat) \u0026 thoi tiet dong",
+                      "Dong bo Web Remote v1.3.0 (W1-W3): cache IndexedDB doc lap tunnel, delta map state, khoa xac thuc media, anim 8 huong, joystick ao, BGM/SFX Web Audio, 5 drawer moi, tien canh \u0026 thoi tiet",
+                      "Bao toan toan bo tinh nang va sua loi cua 1.0.1-rg40 (Flow Mo thanh 24/25/26/27, RealPartySafetyCheck, phuc hoi PT thuc te va phan bo slot ngoai team)"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg40/AllaAi-1.0.1-rg40-win-x64.zip",
-    "sha256":  "163CB93217A23A11AC7F0D9B71E683870E6502EE786727D40E94DA014D90D814"
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg41/AllaAi-1.0.1-rg41-win-x64.zip",
+    "sha256":  "0B385F83F39CF35C351794F848480AFDEAE8C04022ADF03863B23401C4F25CC2",
+    "size_bytes":  159423263,
+    "releases":  [
+                     {
+                         "version":  "1.0.1-rg41",
+                         "version_code":  248,
+                         "release_date":  "2026-12-29",
+                         "description":  "AllaAi 1.0.1-rg41 (Seq 248): Chon tai \u0026 ghi de truc tiep trong 10 phien ban gan nhat (tu don tep thua khi ha ban), nang cap toan dien Map Popup In-Game (P1-P6: DrawingVisual + Culling, multi-pet, chat bubble, WASD, SFX, 10 overlay, tien canh \u0026 thoi tiet), dong bo Web Remote v1.3.0 (W1-W3), va bao toan toan bo rg40",
+                         "changelog":  [
+                                           "Cap nhat da phien ban: chon tai / ghi de trong 10 ban gan nhat ngay tai cua so Kiem tra cap nhat; tu don tep quan ly thua khi ha ban, giu nguyen config va sua loi retry SHA-256",
+                                           "Nang cap Map Popup In-Game P1-P3: DrawingVisual + Viewport Culling giam RAM/CPU, cuoi ngua/danh hieu/tu the nguoi khac, multi-pet di theo, bong bong chat, WASD/giu chuot muot \u0026 SFX da kenh on-demand (SfxIndex.dat)",
+                                           "Nang cap Map Popup In-Game P4-P6: bo sung 10 overlay ingame (Bag/Skill/Pet/Forge/Mall/Friend/Compound/CollectBook/MountTitle/Setting), tien canh che khuat (PropIndex.dat + TextureSize.dat) \u0026 thoi tiet dong",
+                                           "Dong bo Web Remote v1.3.0 (W1-W3): cache IndexedDB doc lap tunnel, delta map state, khoa xac thuc media, anim 8 huong, joystick ao, BGM/SFX Web Audio, 5 drawer moi, tien canh \u0026 thoi tiet",
+                                           "Bao toan toan bo tinh nang va sua loi cua 1.0.1-rg40 (Flow Mo thanh 24/25/26/27, RealPartySafetyCheck, phuc hoi PT thuc te va phan bo slot ngoai team)"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg41/AllaAi-1.0.1-rg41-win-x64.zip",
+                         "sha256":  "0B385F83F39CF35C351794F848480AFDEAE8C04022ADF03863B23401C4F25CC2",
+                         "size_bytes":  159423263
+                     },
+                     {
+                         "version":  "1.0.1-rg40",
+                         "version_code":  247,
+                         "release_date":  "2026-12-29",
+                         "description":  "AllaAi 1.0.1-rg40 (Seq 247): Flow Mo thanh 24/25/26/27, gia co RealPartySafetyCheck \u0026 phuc hoi PT thuc te (bo bypass FastTrain khi FA00 thieu nguoi, giu an toan JoinBattle \u0026 follower ngoai), phan bo slot ngoai team khong ghi de, va bao toan toan bo nang cap rg39l",
+                         "changelog":  [
+                                           "Bo sung Flow Mo thanh 24/25/26/27 (10 thanh vung 24, 25, 26, 27 chi warp cong, keo party theo va dang ky MobileRemote)",
+                                           "Gia co RealPartySafetyCheck \u0026 phuc hoi PT thuc te: bo bypass FastTrain khi roster FA00 xac thuc thieu nguoi, giu an toan JoinBattle va follower theo chu PT ngoai",
+                                           "Dong bo phuc hoi PT qua _partyTravelGate \u0026 BattleAllies/IsAuthoritativePlayer (loai tru clone), tranh mat luot giua tran va ve map train an toan",
+                                           "Sua chia slot ngoai team (SelectOutsiderPartyRowSlot) khong ghi de nguoi ngoai khac va bo sung lenh remote allphanthan, bao toan toan bo rg39l"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg40/AllaAi-1.0.1-rg40-win-x64.zip",
+                         "sha256":  "163CB93217A23A11AC7F0D9B71E683870E6502EE786727D40E94DA014D90D814",
+                         "size_bytes":  158859227
+                     },
+                     {
+                         "version":  "1.0.1-rg39l",
+                         "version_code":  246,
+                         "release_date":  "2026-12-28",
+                         "description":  "AllaAi 1.0.1-rg39l (Seq 246): Tach rieng settings \u0026 snapshot Event 2K/40NPC theo profile .ini tung team, sua thong ke EXP/phut \u0026 Tran/phut 10 phut gan nhat + dong bo EXP khi chet/len cap, va bo sung Auto xe keo 0 dame 5 tran lien tiep tam chuyen Dau vat tiet kiem SP, tren nen rg39k",
+                         "changelog":  [
+                                           "Tach rieng settings va snapshot Event 2K/40NPC theo tung file .ini team (SaveConfigAs tu clone settings, doi team reload sach UI)",
+                                           "Sua thong ke EXP/phut \u0026 Tran/phut cua so 10 phut gan nhat, dong bo EXP khi chet/len cap tranh tinh nham chet tut EXP thanh len cap",
+                                           "Che do Auto (bai train rung): xe keo (Char/Pet) ra skill 3 nhung 0 dame 5 tran lien tiep se tam chuyen Dau vat (10000) tiet kiem SP, co van an toan Turn \u003e= 2 con \u003e= 2 quai bat lai skill 3",
+                                           "Bao toan toan bo nang cap rg39k: Gia co RealPartySafetyCheck, guard forced-flee BattleSceneProtection va fix Trolley Auto buff SP"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39l/AllaAi-1.0.1-rg39l-win-x64.zip",
+                         "sha256":  "1F5A87DBA22B13424354EE2B19B5791BE8DEC3480DEDF3A34CE72BA339314EC0",
+                         "size_bytes":  158850068
+                     },
+                     {
+                         "version":  "1.0.1-rg39k",
+                         "version_code":  245,
+                         "release_date":  "2026-12-28",
+                         "description":  "AllaAi 1.0.1-rg39k (Seq 245): Gia co RealPartySafetyCheck (mo Case 3 full-party train, xu ly thieu thanh vien ngoai bot \u0026 loai tru clone), bo sung guard forced-flee BattleSceneProtection, va fix Trolley Auto buff SP bo qua ban than/clone, tren nen rg39i",
+                         "changelog":  [
+                                           "Gia co RealPartySafetyCheck: mo Case 3 full-party train, xu ly thieu thanh vien ngoai bot/gia lap va loai tru clone khoi dem nguoi trong tran",
+                                           "BattleSceneProtection: bo sung guard forced-flee cho Solo schedule \u0026 tam dung GuildBoss, va ton trong foreground World Boss/Solo Di Gioi",
+                                           "Fix AutoTrainDecisionEngine Trolley buff SP: bo qua tu buff SP cho ban than va clone, giu buff cho dong doi/pet va tu hoi HP",
+                                           "Bao toan toan bo nang cap rg39i: Fix lap kenh bo qua ghost MapEntity (MapId=0) \u0026 xoa roster cu khi doi kenh am tham"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39k/AllaAi-1.0.1-rg39k-win-x64.zip",
+                         "sha256":  "8C068A01C39B12A7F40476B369EF73205873E8850E946C9AE745838B69DC51B5",
+                         "size_bytes":  158830614
+                     },
+                     {
+                         "version":  "1.0.1-rg39i",
+                         "version_code":  244,
+                         "release_date":  "2026-12-28",
+                         "description":  "AllaAi 1.0.1-rg39i (Seq 244): Fix lap kenh bo qua ghost MapEntity bang/xa hoi (MapId=0) va xoa SceneRosterEntityIds cu khi server day doi kenh am tham cung map, tren nen rg39h",
+                         "changelog":  [
+                                           "Fix lap kenh toan doi: bo qua cac ghost MapEntity bang/xa hoi (MapId=0) khi dem nguoi la trong EvaluateStandingChannel",
+                                           "Fix ParseEntitySceneState (0x0C): xoa danh sach SceneRosterEntityIds cu khi server am tham doi kenh tren cung mot map",
+                                           "Bao toan toan bo nang cap rg39h: Chan Giai Kinh (10014)/10009 khoi AI, mo rong TelegramBot, va gia co che do Auto train"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39i/AllaAi-1.0.1-rg39i-win-x64.zip",
+                         "sha256":  "DF696987FE488728C69638968425D89EF4C9147857B3AF9575799B997EAA7062",
+                         "size_bytes":  158827015
+                     },
+                     {
+                         "version":  "1.0.1-rg39h",
+                         "version_code":  243,
+                         "release_date":  "2026-12-28",
+                         "description":  "AllaAi 1.0.1-rg39h (Seq 243): Nang cap lap kenh toan doi (danh gia kenh khong lac quan \u0026 xac nhan ACK server), chan Giai Kinh (10014) \u0026 Giai Ket Gioi (10009) khoi AI, mo rong TelegramBot (tra cuu lv/exp/tien/tran/item/log/boss \u0026 gpt-6-luna), va gia co che do Auto train",
+                         "changelog":  [
+                                           "Nang cap lap kenh toan doi: cross-check du lieu kenh server, tu choi kenh thieu cho hoac thieu xac minh, va doi ACK doi kenh thuc te tu server",
+                                           "AI chien dau: loai bo Giai Kinh (10014) va Giai Ket Gioi (10009) khoi AI, giu uu tien Giai Thuat/Tan Bang truoc Bang Phong",
+                                           "TelegramBot \u0026 AI Agent: bo sung lenh/hoi dap /lv, /exp, /nvcon, /tien, /tran, /item, /log, /bossinfo, ho tro gpt-6-luna \u0026 FleetTelegramBotService",
+                                           "Che do Auto train: co lap TemporaryAiCombatOverrideEnabled, uu tien co Auto trong BattleSkillConfigCodec, va dong bo danh gia map train khi reconnect"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39h/AllaAi-1.0.1-rg39h-win-x64.zip",
+                         "sha256":  "798C901A90C721E3D13B96224C2FBAA85A739783D8149443BCF4539EE5B576CE",
+                         "size_bytes":  158826487
+                     },
+                     {
+                         "version":  "1.0.1-rg39e",
+                         "version_code":  242,
+                         "release_date":  "2026-12-28",
+                         "description":  "AllaAi 1.0.1-rg39e (Seq 242): Fix nap lai kenh khi chuyen canh (giu danh sach kenh da bat \u0026 yeu cau 0x07), nang cap chon kenh Di Gioi toan doi (tru quan ta, an kenh hien tai, thoat nhanh 15s \u0026 phuc hoi kenh train), cung toan bo tinh nang rg39d (Ghi de nang cao, Lap kenh 1 click, Ban do Acc An Toan)",
+                         "changelog":  [
+                                           "Fix nap lai kenh khi chuyen canh: giu danh sach kenh da bat trong cung scene, chi reset khi doi scene that va chu dong yeu cau server gui danh sach kenh (0x07) khi rong",
+                                           "Nang cap chon kenh Di Gioi toan doi: tru so nguoi quan ta, ho tro kenh hien tai bi an khoi AvailableChannels, thoat nhanh 15s khi mac ket va phuc hoi dung kenh train cu sau warp",
+                                           "Bao toan toan bo tinh nang rg39d: Cap nhat khong can tat bot (Ghi de nang cao), Lap kenh 1 click toan doi, va Ban do Acc An Toan (ho tro 2 team train lap kenh trong 1 map)"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39e/AllaAi-1.0.1-rg39e-win-x64.zip",
+                         "sha256":  "1446E9603239DC8B0C6651545A7266F85CE03B8D3AEC42EC72B2E5BB5EDDA923",
+                         "size_bytes":  158809599
+                     },
+                     {
+                         "version":  "1.0.1-rg39d",
+                         "version_code":  241,
+                         "release_date":  "2026-12-27",
+                         "description":  "AllaAi 1.0.1-rg39d (Seq 241): Cap nhat khong can tat bot (Ghi de nang cao), Lap kenh 1 click toan doi, Ban do Acc An Toan (ho tro 2 team train lap kenh trong 1 map), cung nang cap Lich ngay toan team \u0026 bao ve vat pham dac biet",
+                         "changelog":  [
+                                           "Cho phep cap nhat khong can tat bot dang mo (Ghi de nang cao): chi cap nhat tep thay doi, doi tam tep dang khoa sang updates\\stale\\, bao toan config/tai khoan va tu hoan nguyen khi loi",
+                                           "Lap kenh gio chi can 1 click cho toan doi: tu dong dung train, hoi login tuan tu subteam, warp va doi kenh song song ca 4 team ve kenh it nguoi la nhat",
+                                           "Cap nhat Ban do \u0026 Acc An Toan: ho tro 2 team train lap kenh trong 1 map (double-click them/go acc an toan, nut Them toan bo acc la an toan, quan ly DS an toan \u0026 luu config F2)",
+                                           "Nang cap Lich Tu Dong Toan Team (Nhiem vu ngay), bao ve vut vat pham dac biet co co tuong minh AutoDrop/BtnDropNow (vd 23028), cung toan bo hotfix rg39b"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39d/AllaAi-1.0.1-rg39d-win-x64.zip",
+                         "sha256":  "7CB659EAC25D25D417B5A003BAFD8B36AD85CDE0243368AC83946F79F50308BB",
+                         "size_bytes":  158789121
+                     },
+                     {
+                         "version":  "1.0.1-rg39c",
+                         "version_code":  240,
+                         "release_date":  "2026-12-27",
+                         "description":  "AllaAi 1.0.1-rg39c (Seq 240): Nang cap Lich Tu Dong Toan Team (Nhiệm vụ ngày rollback/requeue, defer member ban/reconnect, huy task le \u0026 khong return som TargetSlotIndex), bao ve vut vat pham dac biet co co tuong minh AutoDrop/BtnDropNow (vd 23028), cung toan bo hotfix rg39b",
+                         "changelog":  [
+                                           "Nang cap Lich Tu Dong Toan Team (Nhiem vu ngay): hoan tac \u0026 xep lai khi that bai trong gioi han retry/deadline, hoan chay khi thanh vien ban/auto-reconnect, huy task le truoc khi chay toan team \u0026 khong return som o TargetSlotIndex",
+                                           "Bao ve vut vat pham dac biet (vd Ngoc Boi Man 23028): chi cho phep vut qua AutoDrop/BtnDropNow khi co co tuong minh cua nguoi dung va slot da xac thuc, van khoa cung vat pham gia tri cao",
+                                           "Bao gom toan bo hotfix rg39b: luu config Premium LiteFleet/JoinBattleTrain, bao toan ID Vo tuong 40NPC/Daily/Boss TG, Event 2K (12922/thay do), allkg Turn 2+ \u0026 dung train rung an toan"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39c/AllaAi-1.0.1-rg39c-win-x64.zip",
+                         "sha256":  "968962C022B5249B10EBCA034DAED81CE746A084A345F9F4012AD205EF97CAD4",
+                         "size_bytes":  158735858
+                     },
+                     {
+                         "version":  "1.0.1-rg39b",
+                         "version_code":  239,
+                         "release_date":  "2026-12-27",
+                         "description":  "AllaAi 1.0.1-rg39b (Seq 239): Hotfix luu config subteam Premium (LiteFleet \u0026 JoinBattleTrain) o Low RAM/SaveConfigAs, bao toan ID Vo tuong 40NPC/Daily/Boss TG khi offline, Event 2K (12922, thay do, bo tick thay do), allkg Turn 2+ \u0026 dung train rung an toan",
+                         "changelog":  [
+                                           "Hotfix Premium LiteFleet \u0026 JoinBattleTrain: giu du [LiteSlot1..N] khi xa Low RAM / SaveConfigAs va luu config JoinBattleTrain dung khi tat/bat bot",
+                                           "Bao toan ID Vo tuong 40NPC / Lich Daily / Boss TG khi offline (khong ghi de ve 0)",
+                                           "Hotfix Event 2K: tranh ket/dis tai Thong Dao 12922, gioi han timeout thay do va luu trang thai bo tick Thay do",
+                                           "Sua hoi quy allkg Turn 2+ va bao ve dung Train rung an toan (khong dis / khong bay ve 12001/12003 sau khi dung thu cong)"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg39b/AllaAi-1.0.1-rg39b-win-x64.zip",
+                         "sha256":  "CF695E522327577526D2379EA4D0EC13107F3230F7D9C069035B30A8E293608C",
+                         "size_bytes":  158728707
+                     }
+                 ]
 }
