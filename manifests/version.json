@@ -1,19 +1,35 @@
 {
-    "version":  "1.0.1-rg41",
-    "version_code":  248,
-    "release_date":  "2026-12-29",
-    "description":  "AllaAi 1.0.1-rg41 (Seq 248): Chon tai \u0026 ghi de truc tiep trong 10 phien ban gan nhat (tu don tep thua khi ha ban), nang cap toan dien Map Popup In-Game (P1-P6: DrawingVisual + Culling, multi-pet, chat bubble, WASD, SFX, 10 overlay, tien canh \u0026 thoi tiet), dong bo Web Remote v1.3.0 (W1-W3), va bao toan toan bo rg40",
+    "version":  "1.0.1-rg42",
+    "version_code":  249,
+    "release_date":  "2026-12-30",
+    "description":  "AllaAi 1.0.1-rg42 (Seq 249): Hotfix to xanh to doi chuan PimBot (0x0D/0x0005 vs 0x0D/0x0006), nang cap Map Popup In-Game (Cuong hoan 0x7C, Suu tam the \u0026 chan dung CardPortraits.dat, Lo duc/cuong hoa, Thuong thanh, Pet xuat chien, HUD/Chat, Pathfinding), dong bo Web Remote \u0026 bao toan toan bo rg41",
     "changelog":  [
-                      "Cap nhat da phien ban: chon tai / ghi de trong 10 ban gan nhat ngay tai cua so Kiem tra cap nhat; tu don tep quan ly thua khi ha ban, giu nguyen config va sua loi retry SHA-256",
-                      "Nang cap Map Popup In-Game P1-P3: DrawingVisual + Viewport Culling giam RAM/CPU, cuoi ngua/danh hieu/tu the nguoi khac, multi-pet di theo, bong bong chat, WASD/giu chuot muot \u0026 SFX da kenh on-demand (SfxIndex.dat)",
-                      "Nang cap Map Popup In-Game P4-P6: bo sung 10 overlay ingame (Bag/Skill/Pet/Forge/Mall/Friend/Compound/CollectBook/MountTitle/Setting), tien canh che khuat (PropIndex.dat + TextureSize.dat) \u0026 thoi tiet dong",
-                      "Dong bo Web Remote v1.3.0 (W1-W3): cache IndexedDB doc lap tunnel, delta map state, khoa xac thuc media, anim 8 huong, joystick ao, BGM/SFX Web Audio, 5 drawer moi, tien canh \u0026 thoi tiet",
-                      "Bao toan toan bo tinh nang va sua loi cua 1.0.1-rg40 (Flow Mo thanh 24/25/26/27, RealPartySafetyCheck, phuc hoi PT thuc te va phan bo slot ngoai team)"
+                      "Hotfix to xanh to doi sau login chuan PimBot (0x0D/0x0005 vs 0x0D/0x0006): tach snapshot chua xac nhan, dong gate generation == 1, khoa PartyRosterReconciler, UI read-only \u0026 chan di bat quai thieu nguoi",
+                      "Bo sung bang Cuong hoan / ActivityModel (opcode 0x7C) tren Map Popup In-Game voi tab su kien, countdown, cham do nhan thuong \u0026 doi vat pham",
+                      "Nang cap Suu tam the vo tuong (CardPortraits.dat ma hoa ALLA_UIPKG v2 + CollectCardSort_C.dat) va toi uu giao dien Lo duc, Thuong thanh, Pet xuat chien, HUD/Chat",
+                      "Nang cap tinh toan pathfinding, di chuyen lien tuc, hien thi thuc the / tien canh (MapPropsStore) \u0026 dong bo Web Remote",
+                      "Bao toan toan bo tinh nang cap nhat da phien ban (10 ban gan nhat) va Map Popup In-Game P1-P6 cua 1.0.1-rg41"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg41/AllaAi-1.0.1-rg41-win-x64.zip",
-    "sha256":  "0B385F83F39CF35C351794F848480AFDEAE8C04022ADF03863B23401C4F25CC2",
-    "size_bytes":  159423263,
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg42/AllaAi-1.0.1-rg42-win-x64.zip",
+    "sha256":  "E7A327F6D3020D7B826672A91F370B2E2703EFD5A9139B1D8C98F4BA9A098066",
+    "size_bytes":  163156431,
     "releases":  [
+                     {
+                         "version":  "1.0.1-rg42",
+                         "version_code":  249,
+                         "release_date":  "2026-12-30",
+                         "description":  "AllaAi 1.0.1-rg42 (Seq 249): Hotfix to xanh to doi chuan PimBot (0x0D/0x0005 vs 0x0D/0x0006), nang cap Map Popup In-Game (Cuong hoan 0x7C, Suu tam the \u0026 chan dung CardPortraits.dat, Lo duc/cuong hoa, Thuong thanh, Pet xuat chien, HUD/Chat, Pathfinding), dong bo Web Remote \u0026 bao toan toan bo rg41",
+                         "changelog":  [
+                                           "Hotfix to xanh to doi sau login chuan PimBot (0x0D/0x0005 vs 0x0D/0x0006): tach snapshot chua xac nhan, dong gate generation == 1, khoa PartyRosterReconciler, UI read-only \u0026 chan di bat quai thieu nguoi",
+                                           "Bo sung bang Cuong hoan / ActivityModel (opcode 0x7C) tren Map Popup In-Game voi tab su kien, countdown, cham do nhan thuong \u0026 doi vat pham",
+                                           "Nang cap Suu tam the vo tuong (CardPortraits.dat ma hoa ALLA_UIPKG v2 + CollectCardSort_C.dat) va toi uu giao dien Lo duc, Thuong thanh, Pet xuat chien, HUD/Chat",
+                                           "Nang cap tinh toan pathfinding, di chuyen lien tuc, hien thi thuc the / tien canh (MapPropsStore) \u0026 dong bo Web Remote",
+                                           "Bao toan toan bo tinh nang cap nhat da phien ban (10 ban gan nhat) va Map Popup In-Game P1-P6 cua 1.0.1-rg41"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg42/AllaAi-1.0.1-rg42-win-x64.zip",
+                         "sha256":  "E7A327F6D3020D7B826672A91F370B2E2703EFD5A9139B1D8C98F4BA9A098066",
+                         "size_bytes":  163156431
+                     },
                      {
                          "version":  "1.0.1-rg41",
                          "version_code":  248,
@@ -129,7 +145,7 @@
                          "release_date":  "2026-12-21",
                          "description":  "AllaAi 1.0.1-rg33 (Seq 229)",
                          "changelog":  [
-                                           "AllaAi 1.0.1-rg33 (Seq 229)"
+
                                        ],
                          "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg33/AllaAi-1.0.1-rg33-win-x64.zip",
                          "sha256":  "EA3374CF16A46E39D46221A90F734BD5A56422CA7A29F4A44E7A41DCF9F804BE",
@@ -141,23 +157,11 @@
                          "release_date":  "2026-12-21",
                          "description":  "AllaAi 1.0.1-rg32 (Seq 228)",
                          "changelog":  [
-                                           "AllaAi 1.0.1-rg32 (Seq 228)"
+
                                        ],
                          "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg32/AllaAi-1.0.1-rg32-win-x64.zip",
                          "sha256":  "7815B22E015428472191199700D51A15EE6F02958A80F1CB6B774BFFD3A9AF01",
                          "size_bytes":  153124065
-                     },
-                     {
-                         "version":  "1.0.1-rg31",
-                         "version_code":  227,
-                         "release_date":  "2026-12-20",
-                         "description":  "AllaAi 1.0.1-rg31 (Seq 227)",
-                         "changelog":  [
-                                           "AllaAi 1.0.1-rg31 (Seq 227)"
-                                       ],
-                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg31/AllaAi-1.0.1-rg31-win-x64.zip",
-                         "sha256":  "6539A3FB9DEC54485FED297632297F5663389C55A63C9D14820F813D21016BBA",
-                         "size_bytes":  156563328
                      }
                  ]
 }
