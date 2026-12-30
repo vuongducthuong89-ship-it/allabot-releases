@@ -2,13 +2,13 @@
     "version":  "1.0.1-rg42",
     "version_code":  249,
     "release_date":  "2026-12-30",
-    "description":  "AllaAi 1.0.1-rg42 (Seq 249): Hotfix to xanh to doi chuan PimBot (0x0D/0x0005 vs 0x0D/0x0006), nang cap Map Popup In-Game (Cuong hoan 0x7C, Suu tam the \u0026 chan dung CardPortraits.dat, Lo duc/cuong hoa, Thuong thanh, Pet xuat chien, HUD/Chat, Pathfinding), dong bo Web Remote \u0026 bao toan toan bo rg41",
+    "description":  "AllaAi 1.0.1-rg42 (Seq 249): Sua loi hien thi trang thai to doi sau dang nhap, nang cap Map Popup In-Game (bang Cuong hoan, Suu tam the \u0026 chan dung vo tuong, Lo duc/cuong hoa, Thuong thanh, Pet xuat chien, HUD/Chat, tim duong), dong bo Web Remote \u0026 bao toan toan bo rg41",
     "changelog":  [
-                      "Hotfix to xanh to doi sau login chuan PimBot (0x0D/0x0005 vs 0x0D/0x0006): tach snapshot chua xac nhan, dong gate generation == 1, khoa PartyRosterReconciler, UI read-only \u0026 chan di bat quai thieu nguoi",
-                      "Bo sung bang Cuong hoan / ActivityModel (opcode 0x7C) tren Map Popup In-Game voi tab su kien, countdown, cham do nhan thuong \u0026 doi vat pham",
-                      "Nang cap Suu tam the vo tuong (CardPortraits.dat ma hoa ALLA_UIPKG v2 + CollectCardSort_C.dat) va toi uu giao dien Lo duc, Thuong thanh, Pet xuat chien, HUD/Chat",
-                      "Nang cap tinh toan pathfinding, di chuyen lien tuc, hien thi thuc the / tien canh (MapPropsStore) \u0026 dong bo Web Remote",
-                      "Bao toan toan bo tinh nang cap nhat da phien ban (10 ban gan nhat) va Map Popup In-Game P1-P6 cua 1.0.1-rg41"
+                      "Sua loi hien thi trang thai to doi sau khi dang nhap lai: dong bo dung thanh vien thuc te trong doi, tranh bao xanh ao va han che di train thieu nguoi",
+                      "Bo sung giao dien su kien Cuong hoan ngay tren Map Popup In-Game voi tab su kien, dem nguoc thoi gian, cham do nhan thuong va doi vat pham",
+                      "Nang cap Suu tam the vo tuong kem hinh chan dung, bo loc phan loai va toi uu giao dien Lo duc/cuong hoa, Thuong thanh, Pet xuat chien, HUD/Chat",
+                      "Cai thien tim duong di chuyen lien tuc, hien thi tien canh tren Map Popup va dong bo trang thai moi len Web Remote",
+                      "Bao toan toan bo tinh nang cap nhat da phien ban (chon 10 ban gan nhat) va Map Popup In-Game cua 1.0.1-rg41"
                   ],
     "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg42/AllaAi-1.0.1-rg42-win-x64.zip",
     "sha256":  "E7A327F6D3020D7B826672A91F370B2E2703EFD5A9139B1D8C98F4BA9A098066",
@@ -18,13 +18,13 @@
                          "version":  "1.0.1-rg42",
                          "version_code":  249,
                          "release_date":  "2026-12-30",
-                         "description":  "AllaAi 1.0.1-rg42 (Seq 249): Hotfix to xanh to doi chuan PimBot (0x0D/0x0005 vs 0x0D/0x0006), nang cap Map Popup In-Game (Cuong hoan 0x7C, Suu tam the \u0026 chan dung CardPortraits.dat, Lo duc/cuong hoa, Thuong thanh, Pet xuat chien, HUD/Chat, Pathfinding), dong bo Web Remote \u0026 bao toan toan bo rg41",
+                         "description":  "AllaAi 1.0.1-rg42 (Seq 249): Sua loi hien thi trang thai to doi sau dang nhap, nang cap Map Popup In-Game (bang Cuong hoan, Suu tam the \u0026 chan dung vo tuong, Lo duc/cuong hoa, Thuong thanh, Pet xuat chien, HUD/Chat, tim duong), dong bo Web Remote \u0026 bao toan toan bo rg41",
                          "changelog":  [
-                                           "Hotfix to xanh to doi sau login chuan PimBot (0x0D/0x0005 vs 0x0D/0x0006): tach snapshot chua xac nhan, dong gate generation == 1, khoa PartyRosterReconciler, UI read-only \u0026 chan di bat quai thieu nguoi",
-                                           "Bo sung bang Cuong hoan / ActivityModel (opcode 0x7C) tren Map Popup In-Game voi tab su kien, countdown, cham do nhan thuong \u0026 doi vat pham",
-                                           "Nang cap Suu tam the vo tuong (CardPortraits.dat ma hoa ALLA_UIPKG v2 + CollectCardSort_C.dat) va toi uu giao dien Lo duc, Thuong thanh, Pet xuat chien, HUD/Chat",
-                                           "Nang cap tinh toan pathfinding, di chuyen lien tuc, hien thi thuc the / tien canh (MapPropsStore) \u0026 dong bo Web Remote",
-                                           "Bao toan toan bo tinh nang cap nhat da phien ban (10 ban gan nhat) va Map Popup In-Game P1-P6 cua 1.0.1-rg41"
+                                           "Sua loi hien thi trang thai to doi sau khi dang nhap lai: dong bo dung thanh vien thuc te trong doi, tranh bao xanh ao va han che di train thieu nguoi",
+                                           "Bo sung giao dien su kien Cuong hoan ngay tren Map Popup In-Game voi tab su kien, dem nguoc thoi gian, cham do nhan thuong va doi vat pham",
+                                           "Nang cap Suu tam the vo tuong kem hinh chan dung, bo loc phan loai va toi uu giao dien Lo duc/cuong hoa, Thuong thanh, Pet xuat chien, HUD/Chat",
+                                           "Cai thien tim duong di chuyen lien tuc, hien thi tien canh tren Map Popup va dong bo trang thai moi len Web Remote",
+                                           "Bao toan toan bo tinh nang cap nhat da phien ban (chon 10 ban gan nhat) va Map Popup In-Game cua 1.0.1-rg41"
                                        ],
                          "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg42/AllaAi-1.0.1-rg42-win-x64.zip",
                          "sha256":  "E7A327F6D3020D7B826672A91F370B2E2703EFD5A9139B1D8C98F4BA9A098066",
