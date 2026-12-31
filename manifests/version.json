@@ -1,19 +1,35 @@
 {
-    "version":  "1.0.1-rg42",
-    "version_code":  249,
-    "release_date":  "2026-12-30",
-    "description":  "AllaAi 1.0.1-rg42 (Seq 249): Sua loi hien thi trang thai to doi sau dang nhap, nang cap Map Popup In-Game (bang Cuong hoan, Suu tam the \u0026 chan dung vo tuong, Lo duc/cuong hoa, Thuong thanh, Pet xuat chien, HUD/Chat, tim duong), dong bo Web Remote \u0026 bao toan toan bo rg41",
+    "version":  "1.0.1-rg43",
+    "version_code":  250,
+    "release_date":  "2026-12-31",
+    "description":  "AllaAi 1.0.1-rg43 (Seq 250): Nang cap Map Popup In-Game (Cay Tien \u0026 Bingo Nam Moi, IngameUI.dat), Event 2K chien thuat chi tiet 33 tang, Bingo Nam Moi (Action 0x0128), Mobile Remote Cloudflare Relay \u0026 sua loi Outsider Party",
     "changelog":  [
-                      "Sua loi hien thi trang thai to doi sau khi dang nhap lai: dong bo dung thanh vien thuc te trong doi, tranh bao xanh ao va han che di train thieu nguoi",
-                      "Bo sung giao dien su kien Cuong hoan ngay tren Map Popup In-Game voi tab su kien, dem nguoc thoi gian, cham do nhan thuong va doi vat pham",
-                      "Nang cap Suu tam the vo tuong kem hinh chan dung, bo loc phan loai va toi uu giao dien Lo duc/cuong hoa, Thuong thanh, Pet xuat chien, HUD/Chat",
-                      "Cai thien tim duong di chuyen lien tuc, hien thi tien canh tren Map Popup va dong bo trang thai moi len Web Remote",
-                      "Bao toan toan bo tinh nang cap nhat da phien ban (chon 10 ban gan nhat) va Map Popup In-Game cua 1.0.1-rg41"
+                      "Nang cap Map Popup In-Game: bo sung tab Cay Tien (MoneyTree), tab Bingo Nam Moi trong bang Qua va cap nhat giao dien Cuong hoan / IngameUI.dat",
+                      "Event 2K chi tiet 33 tang: giao dien lua chon chien thuat tung tang, ghi de Pet/Do/AI rieng cho tang, chia se preset va directive tung NPC",
+                      "Cap nhat Bingo Nam Moi (Action 0x0128, Li Xi May Man 40101..40121, nhiem vu 40201..40215, doi bang 40313..40315) va bo chon su kien",
+                      "Nang cap Mobile Remote dung Cloudflare Workers Relay (0MB RAM phu, khong gioi han 429) va dong bo Web Remote",
+                      "Sua loi ket noi Outsider Party, luu cau hinh MainWindow va bao toan day du tinh nang tu 1.0.1-rg42"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg42/AllaAi-1.0.1-rg42-win-x64.zip",
-    "sha256":  "E7A327F6D3020D7B826672A91F370B2E2703EFD5A9139B1D8C98F4BA9A098066",
-    "size_bytes":  163156431,
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg43/AllaAi-1.0.1-rg43-win-x64.zip",
+    "sha256":  "2F0CD11C32FAB4E3EEEEC2E7172E4459F51DA543375A98BD99960E7B47196A04",
+    "size_bytes":  164236939,
     "releases":  [
+                     {
+                         "version":  "1.0.1-rg43",
+                         "version_code":  250,
+                         "release_date":  "2026-12-31",
+                         "description":  "AllaAi 1.0.1-rg43 (Seq 250): Nang cap Map Popup In-Game (Cay Tien \u0026 Bingo Nam Moi, IngameUI.dat), Event 2K chien thuat chi tiet 33 tang, Bingo Nam Moi (Action 0x0128), Mobile Remote Cloudflare Relay \u0026 sua loi Outsider Party",
+                         "changelog":  [
+                                           "Nang cap Map Popup In-Game: bo sung tab Cay Tien (MoneyTree), tab Bingo Nam Moi trong bang Qua va cap nhat giao dien Cuong hoan / IngameUI.dat",
+                                           "Event 2K chi tiet 33 tang: giao dien lua chon chien thuat tung tang, ghi de Pet/Do/AI rieng cho tang, chia se preset va directive tung NPC",
+                                           "Cap nhat Bingo Nam Moi (Action 0x0128, Li Xi May Man 40101..40121, nhiem vu 40201..40215, doi bang 40313..40315) va bo chon su kien",
+                                           "Nang cap Mobile Remote dung Cloudflare Workers Relay (0MB RAM phu, khong gioi han 429) va dong bo Web Remote",
+                                           "Sua loi ket noi Outsider Party, luu cau hinh MainWindow va bao toan day du tinh nang tu 1.0.1-rg42"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg43/AllaAi-1.0.1-rg43-win-x64.zip",
+                         "sha256":  "2F0CD11C32FAB4E3EEEEC2E7172E4459F51DA543375A98BD99960E7B47196A04",
+                         "size_bytes":  164236939
+                     },
                      {
                          "version":  "1.0.1-rg42",
                          "version_code":  249,
@@ -150,18 +166,6 @@
                          "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg33/AllaAi-1.0.1-rg33-win-x64.zip",
                          "sha256":  "EA3374CF16A46E39D46221A90F734BD5A56422CA7A29F4A44E7A41DCF9F804BE",
                          "size_bytes":  153124613
-                     },
-                     {
-                         "version":  "1.0.1-rg32",
-                         "version_code":  228,
-                         "release_date":  "2026-12-21",
-                         "description":  "AllaAi 1.0.1-rg32 (Seq 228)",
-                         "changelog":  [
-
-                                       ],
-                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg32/AllaAi-1.0.1-rg32-win-x64.zip",
-                         "sha256":  "7815B22E015428472191199700D51A15EE6F02958A80F1CB6B774BFFD3A9AF01",
-                         "size_bytes":  153124065
                      }
                  ]
 }
