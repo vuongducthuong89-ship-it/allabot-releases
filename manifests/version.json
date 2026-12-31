@@ -1,19 +1,35 @@
 {
-    "version":  "1.0.1-rg43",
-    "version_code":  250,
+    "version":  "1.0.1-rg47",
+    "version_code":  253,
     "release_date":  "2026-12-31",
-    "description":  "AllaAi 1.0.1-rg43 (Seq 250): Nang cap Map Popup In-Game (Cay Tien \u0026 Bingo Nam Moi, IngameUI.dat), Event 2K chien thuat chi tiet 33 tang, Bingo Nam Moi (Action 0x0128), Mobile Remote Cloudflare Relay \u0026 sua loi Outsider Party",
+    "description":  "AllaAi 1.0.1-rg47 (Seq 253): Sub Team theo lich Di Gioi to doi Team chinh (khong PT), toi uu di chuyen/to doi AllaBotLite2, goi tai nhe ~25.7 MiB tai 9 pack R2 khi dang nhap \u0026 bao toan day du rg43",
     "changelog":  [
-                      "Nang cap Map Popup In-Game: bo sung tab Cay Tien (MoneyTree), tab Bingo Nam Moi trong bang Qua va cap nhat giao dien Cuong hoan / IngameUI.dat",
-                      "Event 2K chi tiet 33 tang: giao dien lua chon chien thuat tung tang, ghi de Pet/Do/AI rieng cho tang, chia se preset va directive tung NPC",
-                      "Cap nhat Bingo Nam Moi (Action 0x0128, Li Xi May Man 40101..40121, nhiem vu 40201..40215, doi bang 40313..40315) va bo chon su kien",
-                      "Nang cap Mobile Remote dung Cloudflare Workers Relay (0MB RAM phu, khong gioi han 429) va dong bo Web Remote",
-                      "Sua loi ket noi Outsider Party, luu cau hinh MainWindow va bao toan day du tinh nang tu 1.0.1-rg42"
+                      "Sub Team (LiteFleet): Bo sung tuy chon \u0027Theo lich DG to doi Team chinh (khong PT)\u0027 de tu vao Di Gioi 49942 theo lich Team chinh va tu thoat ve map/kenh cu",
+                      "Sua dong bo kenh \u0026 di chuyen nhom Sub Team: thu lai khi dong bo kenh that bai, truyen du team online khi di cong va cai thien AllaBotLite2 (giai tan truoc khi travel, chap nhan xin vao doi, tim kenh du phong)",
+                      "Goi tai nhe ~25.7 MiB chuan R2: 9 pack do hoa/UI duoc tai va xac thuc 1 lan sau khi dang nhap vao LocalAppData\\AllaBotCS\\Assets",
+                      "Sua loi chung thuc ban quyen tai tai nguyen lan dau sau dang nhap \u0026 uu tien doc pack moi khi cap nhat tu ban cu",
+                      "Bao toan day du tinh nang tu 1.0.1-rg43 (Map Popup In-Game Cay Tien \u0026 Bingo Nam Moi, Event 2K 33 tang, Bingo 0x0128, Mobile Remote Cloudflare Relay)"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg43/AllaAi-1.0.1-rg43-win-x64.zip",
-    "sha256":  "2F0CD11C32FAB4E3EEEEC2E7172E4459F51DA543375A98BD99960E7B47196A04",
-    "size_bytes":  164236939,
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg47/AllaAi-1.0.1-rg47-win-x64.zip",
+    "sha256":  "A0B0E6E074A1A422C23BB2D8BAA9C13E42D87C24370D6C0F0F914B6D946A450F",
+    "size_bytes":  26957840,
     "releases":  [
+                     {
+                         "version":  "1.0.1-rg47",
+                         "version_code":  253,
+                         "release_date":  "2026-12-31",
+                         "description":  "AllaAi 1.0.1-rg47 (Seq 253): Sub Team theo lich Di Gioi to doi Team chinh (khong PT), toi uu di chuyen/to doi AllaBotLite2, goi tai nhe ~25.7 MiB tai 9 pack R2 khi dang nhap \u0026 bao toan day du rg43",
+                         "changelog":  [
+                                           "Sub Team (LiteFleet): Bo sung tuy chon \u0027Theo lich DG to doi Team chinh (khong PT)\u0027 de tu vao Di Gioi 49942 theo lich Team chinh va tu thoat ve map/kenh cu",
+                                           "Sua dong bo kenh \u0026 di chuyen nhom Sub Team: thu lai khi dong bo kenh that bai, truyen du team online khi di cong va cai thien AllaBotLite2 (giai tan truoc khi travel, chap nhan xin vao doi, tim kenh du phong)",
+                                           "Goi tai nhe ~25.7 MiB chuan R2: 9 pack do hoa/UI duoc tai va xac thuc 1 lan sau khi dang nhap vao LocalAppData\\AllaBotCS\\Assets",
+                                           "Sua loi chung thuc ban quyen tai tai nguyen lan dau sau dang nhap \u0026 uu tien doc pack moi khi cap nhat tu ban cu",
+                                           "Bao toan day du tinh nang tu 1.0.1-rg43 (Map Popup In-Game Cay Tien \u0026 Bingo Nam Moi, Event 2K 33 tang, Bingo 0x0128, Mobile Remote Cloudflare Relay)"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg47/AllaAi-1.0.1-rg47-win-x64.zip",
+                         "sha256":  "A0B0E6E074A1A422C23BB2D8BAA9C13E42D87C24370D6C0F0F914B6D946A450F",
+                         "size_bytes":  26957840
+                     },
                      {
                          "version":  "1.0.1-rg43",
                          "version_code":  250,
@@ -154,18 +170,6 @@
                          "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg35/AllaAi-1.0.1-rg35-win-x64.zip",
                          "sha256":  "2FFB80C0BAAF8C83BB1F06E98B878480A1D2A7F3660E710C55C51083EE9B98A7",
                          "size_bytes":  157055395
-                     },
-                     {
-                         "version":  "1.0.1-rg33",
-                         "version_code":  229,
-                         "release_date":  "2026-12-21",
-                         "description":  "AllaAi 1.0.1-rg33 (Seq 229)",
-                         "changelog":  [
-
-                                       ],
-                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg33/AllaAi-1.0.1-rg33-win-x64.zip",
-                         "sha256":  "EA3374CF16A46E39D46221A90F734BD5A56422CA7A29F4A44E7A41DCF9F804BE",
-                         "size_bytes":  153124613
                      }
                  ]
 }
