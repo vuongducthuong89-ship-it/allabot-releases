@@ -1,19 +1,35 @@
 {
-    "version":  "1.0.1-rg47",
-    "version_code":  253,
-    "release_date":  "2026-12-31",
-    "description":  "AllaAi 1.0.1-rg47 (Seq 253): Sub Team theo lich Di Gioi to doi Team chinh (khong PT), toi uu di chuyen/to doi AllaBotLite2, goi tai nhe ~25.7 MiB tai 9 pack R2 khi dang nhap \u0026 bao toan day du rg43",
+    "version":  "1.0.1-rg48",
+    "version_code":  254,
+    "release_date":  "2027-01-01",
+    "description":  "AllaAi 1.0.1-rg48 (Seq 254): Tu dong Than Thuat (13032), che do Phan than Damage/Hybrid, Can Khon Thien Loi (14054) cho Event 2K/40NPC/Boss Doan \u0026 Map 12938, doi qua su kien gop 0x7C/0003 thang 01/2027 \u0026 bao toan day du rg47",
     "changelog":  [
-                      "Sub Team (LiteFleet): Bo sung tuy chon \u0027Theo lich DG to doi Team chinh (khong PT)\u0027 de tu vao Di Gioi 49942 theo lich Team chinh va tu thoat ve map/kenh cu",
-                      "Sua dong bo kenh \u0026 di chuyen nhom Sub Team: thu lai khi dong bo kenh that bai, truyen du team online khi di cong va cai thien AllaBotLite2 (giai tan truoc khi travel, chap nhan xin vao doi, tim kenh du phong)",
-                      "Goi tai nhe ~25.7 MiB chuan R2: 9 pack do hoa/UI duoc tai va xac thuc 1 lan sau khi dang nhap vao LocalAppData\\AllaBotCS\\Assets",
-                      "Sua loi chung thuc ban quyen tai tai nguyen lan dau sau dang nhap \u0026 uu tien doc pack moi khi cap nhat tu ban cu",
-                      "Bao toan day du tinh nang tu 1.0.1-rg43 (Map Popup In-Game Cay Tien \u0026 Bingo Nam Moi, Event 2K 33 tang, Bingo 0x0128, Mobile Remote Cloudflare Relay)"
+                      "Tu dong Than Thuat (13032) cho Event 2K (10 GD + 33 tang chi tiet), Event 40NPC (GD1 \u0026 GD2) va Boss Doan (49951): SP \u003e= 120, chan nguoi cam cung, uu tien Turn 1-2 / Pet chet / Pet yeu va bao ve Pet chien thuat (Luu Bi, Ket Gioi)",
+                      "Che do Phan than Damage | Hybrid trong tab Chien dau AI: mac dinh uu tien DPS, Hybrid chi phu hoi sinh/giai/hoi mau khi nguy cap; chan skill he Tam, skill Cung va 14054/14060",
+                      "Tu dong Can Khon Thien Loi (14054 don the) cho 2K \u0026 40NPC: khong Thuy, tong ATK \u003c= 300, \u003e= 60% dich dinh CC/debuff, Thuy nha an toan, toi da 2 nguoi/turn va phan phoi theo thu tu atk o Map 12938 (Long Vuong \u0026 Ngoc De)",
+                      "Nang cap Tat ca doi qua su kien: doi gop theo me 0x7C/0003, thu tu Giang Sinh Do (29469) 01/2027 va tu reset cache doi qua khi sang thang moi",
+                      "Bao toan day du tinh nang 1.0.1-rg47 (Sub Team theo lich DG Team chinh, dong bo kenh/PT AllaBotLite2, goi tai nhe R2)"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg47/AllaAi-1.0.1-rg47-win-x64.zip",
-    "sha256":  "A0B0E6E074A1A422C23BB2D8BAA9C13E42D87C24370D6C0F0F914B6D946A450F",
-    "size_bytes":  26957840,
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg48/AllaAi-1.0.1-rg48-win-x64.zip",
+    "sha256":  "C3EDCDC1735A19D5D871003334D8524EF54788C73D7E34B99AA07603BDF7368B",
+    "size_bytes":  27006861,
     "releases":  [
+                     {
+                         "version":  "1.0.1-rg48",
+                         "version_code":  254,
+                         "release_date":  "2027-01-01",
+                         "description":  "AllaAi 1.0.1-rg48 (Seq 254): Tu dong Than Thuat (13032), che do Phan than Damage/Hybrid, Can Khon Thien Loi (14054) cho Event 2K/40NPC/Boss Doan \u0026 Map 12938, doi qua su kien gop 0x7C/0003 thang 01/2027 \u0026 bao toan day du rg47",
+                         "changelog":  [
+                                           "Tu dong Than Thuat (13032) cho Event 2K (10 GD + 33 tang chi tiet), Event 40NPC (GD1 \u0026 GD2) va Boss Doan (49951): SP \u003e= 120, chan nguoi cam cung, uu tien Turn 1-2 / Pet chet / Pet yeu va bao ve Pet chien thuat (Luu Bi, Ket Gioi)",
+                                           "Che do Phan than Damage | Hybrid trong tab Chien dau AI: mac dinh uu tien DPS, Hybrid chi phu hoi sinh/giai/hoi mau khi nguy cap; chan skill he Tam, skill Cung va 14054/14060",
+                                           "Tu dong Can Khon Thien Loi (14054 don the) cho 2K \u0026 40NPC: khong Thuy, tong ATK \u003c= 300, \u003e= 60% dich dinh CC/debuff, Thuy nha an toan, toi da 2 nguoi/turn va phan phoi theo thu tu atk o Map 12938 (Long Vuong \u0026 Ngoc De)",
+                                           "Nang cap Tat ca doi qua su kien: doi gop theo me 0x7C/0003, thu tu Giang Sinh Do (29469) 01/2027 va tu reset cache doi qua khi sang thang moi",
+                                           "Bao toan day du tinh nang 1.0.1-rg47 (Sub Team theo lich DG Team chinh, dong bo kenh/PT AllaBotLite2, goi tai nhe R2)"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg48/AllaAi-1.0.1-rg48-win-x64.zip",
+                         "sha256":  "C3EDCDC1735A19D5D871003334D8524EF54788C73D7E34B99AA07603BDF7368B",
+                         "size_bytes":  27006861
+                     },
                      {
                          "version":  "1.0.1-rg47",
                          "version_code":  253,
@@ -155,21 +171,6 @@
                          "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg35b/AllaAi-1.0.1-rg35b-win-x64.zip",
                          "sha256":  "C5D4395C3FB03CA7C0C60449135CD5E7DD8DB3437D56D061085B07214D800AF7",
                          "size_bytes":  157066537
-                     },
-                     {
-                         "version":  "1.0.1-rg35",
-                         "version_code":  233,
-                         "release_date":  "2026-12-24",
-                         "description":  "AllaAi 1.0.1-rg35 (Seq 233): Tai sinh farm item 59841 dung skill Train toan team, sua chuan Q1/Q2/Q3/Dich Tien va them 3 script AutoQuest Tai sinh",
-                         "changelog":  [
-                                           "Tai sinh: Chuyen toan team sang skill Train khi farm item 59841 (giu nguyen cau hinh Train tung acc) va tu tra ve AI/che do cu sau khi farm",
-                                           "Sua chuan chuoi Tai sinh theo du lieu game: Q1 (Thien Ac Phan Tranh), Q2 (Keu Ngay Goi Dem \u0026 nut Chuan bi toi cua 59841), Q3 (Hanh Trinh Mao Hiem) va Q nghe Dich Tien",
-                                           "Mo rong AutoQuest (equip_item, restore_body, combat_mode, farm_honeybee) va them 3 script Tai sinh trong Config/AutoQuest/Scripts/",
-                                           "Giu nguyen tat ca cai tien rg34/rg34b/rg34c (Low-RAM/Tray, bao ve module Tai sinh on-demand, ep ra do doi 1 minh \u0026 grace 650ms)"
-                                       ],
-                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg35/AllaAi-1.0.1-rg35-win-x64.zip",
-                         "sha256":  "2FFB80C0BAAF8C83BB1F06E98B878480A1D2A7F3660E710C55C51083EE9B98A7",
-                         "size_bytes":  157055395
                      }
                  ]
 }
