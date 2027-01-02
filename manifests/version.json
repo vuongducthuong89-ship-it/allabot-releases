@@ -1,22 +1,37 @@
 {
-    "version":  "1.0.1-rg50",
-    "version_code":  256,
+    "version":  "1.0.1-rg50b",
+    "version_code":  257,
     "release_date":  "2027-01-03",
-    "description":  "AllaAi 1.0.1-rg50 (Seq 256): Event 2K mang 4 Pet, Map Popup chuan APK + Data/MapSprites.dat muc 2 \u0026 dong bo/toi uu Web Remote v1.3.5 (UI Atlas, Batch RPC, SelfWalkPredictor, HeadIcon \u0026 CardPortraits)",
+    "description":  "AllaAi 1.0.1-rg50b (Seq 257): Hotfix bao ve che do danh Auto/Train khi train rung dai gio khong bi chuyen ve AI (40NPC/2K/Reborn/AutoQuest, RefreshTrainCleanState, Premium check)",
     "changelog":  [
-                      "Event 2K: ho tro cau hinh 4 Pet mang theo (Event2KCarryPetDialog / Event2KCarryPetSyncPlanner), dong bo AI/Skill va doi hinh leo thap 2K",
-                      "Map Popup \u0026 MapSprites.dat: chuan hoa hoat anh nhan vat/pet/NPC, frame offset \u0026 di chuyen/cuoi theo APK TS Origin VTC, nang cap Data/MapSprites.dat muc 2",
-                      "Web Remote v1.3.5: dong bo Map Popup thuc chuan APK (SelfWalkPredictor, MotionTrack, HeadIcon avatar HUD, CardPortraits, Batch Asset RPC, UI Atlas 1 request) va toi uu quota Cloudflare Relay Free-Tier",
-                      "Bao toan day du ban sua loi 1.0.1-rg49 (Qua ngay Rollover, Diem danh, Qua Online, 0x7C, Qua Ban be, sua ket Dung/Chuyen canh, chan Ket Gioi/Bang Phong \u003c Lv5) va 1.0.1-rg48"
+                      "Hotfix che do danh Auto/Train: chong ghi de bat buoc sang AI vao battle_skill_config.json khi 40NPC / Event 2K / Reborn / AutoQuest tam bat AI",
+                      "Hoan tra dung che do danh (Auto/Train/AI) khi 40NPC ket thuc som/loi/qua gioi han reconnect, va tu phuc hoi khi start train (RefreshTrainCleanStateForStart)",
+                      "Chan kiem tra Premium tam thoi/mang chap chon ha cap sai Auto ve AI, dong bo UI checkbox chong race condition",
+                      "Bao toan day du tinh nang 1.0.1-rg50 (Event 2K mang 4 Pet, Map Popup chuan APK + MapSprites.dat muc 2, Web Remote v1.3.5) va 1.0.1-rg49"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg50/AllaAi-1.0.1-rg50-win-x64.zip",
-    "sha256":  "EE5E5D2F9B6B717F7C10D176D9848BCC1AD7E50A1CB0405C2648B757777411A1",
-    "size_bytes":  27113207,
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg50b/AllaAi-1.0.1-rg50b-win-x64.zip",
+    "sha256":  "16269F51A19F1A2C42CED04D60E5AB0DB9DED923EFFD1F2D1C1E7FFDD2D615AF",
+    "size_bytes":  27120930,
     "releases":  [
+                     {
+                         "version":  "1.0.1-rg50b",
+                         "version_code":  257,
+                         "release_date":  "2027-01-03",
+                         "description":  "AllaAi 1.0.1-rg50b (Seq 257): Hotfix bao ve che do danh Auto/Train khi train rung dai gio khong bi chuyen ve AI (40NPC/2K/Reborn/AutoQuest, RefreshTrainCleanState, Premium check)",
+                         "changelog":  [
+                                           "Hotfix che do danh Auto/Train: chong ghi de bat buoc sang AI vao battle_skill_config.json khi 40NPC / Event 2K / Reborn / AutoQuest tam bat AI",
+                                           "Hoan tra dung che do danh (Auto/Train/AI) khi 40NPC ket thuc som/loi/qua gioi han reconnect, va tu phuc hoi khi start train (RefreshTrainCleanStateForStart)",
+                                           "Chan kiem tra Premium tam thoi/mang chap chon ha cap sai Auto ve AI, dong bo UI checkbox chong race condition",
+                                           "Bao toan day du tinh nang 1.0.1-rg50 (Event 2K mang 4 Pet, Map Popup chuan APK + MapSprites.dat muc 2, Web Remote v1.3.5) va 1.0.1-rg49"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg50b/AllaAi-1.0.1-rg50b-win-x64.zip",
+                         "sha256":  "16269F51A19F1A2C42CED04D60E5AB0DB9DED923EFFD1F2D1C1E7FFDD2D615AF",
+                         "size_bytes":  27120930
+                     },
                      {
                          "version":  "1.0.1-rg50",
                          "version_code":  256,
-                         "release_date":  "2027-01-03",
+                         "release_date":  "2027-01-02",
                          "description":  "AllaAi 1.0.1-rg50 (Seq 256): Event 2K mang 4 Pet, Map Popup chuan APK + Data/MapSprites.dat muc 2 \u0026 dong bo/toi uu Web Remote v1.3.5 (UI Atlas, Batch RPC, SelfWalkPredictor, HeadIcon \u0026 CardPortraits)",
                          "changelog":  [
                                            "Event 2K: ho tro cau hinh 4 Pet mang theo (Event2KCarryPetDialog / Event2KCarryPetSyncPlanner), dong bo AI/Skill va doi hinh leo thap 2K",
@@ -154,22 +169,6 @@
                          "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg38/AllaAi-1.0.1-rg38-win-x64.zip",
                          "sha256":  "447287DF2F063A11C3D46C5FAB00AFC3CBC161EB41CF006D92CE9483CB025FFA",
                          "size_bytes":  158691795
-                     },
-                     {
-                         "version":  "1.0.1-rg37",
-                         "version_code":  236,
-                         "release_date":  "2026-12-26",
-                         "description":  "AllaAi 1.0.1-rg37 (Seq 236): Sua tick can phu (\u003c60p), sua nhan qua 40NPC, nang cap vut do tay, nang cap tu mua HP/SP chuan ==0 \u0026 NPC12, nang cap hen gio rieng tung acc, them che do Auto (Premium)",
-                         "changelog":  [
-                                           "Sua tick chon can phu Di Gioi Ho Phu (\u003c 60 phut, hien thi trang thai cho khi con \u003e= 60 phut)",
-                                           "Sua tu dong nhan qua 40NPC (thu lai 1 lan cho cac slot loi, bao toan trang thai Auto qua snapshot)",
-                                           "Nang cap tinh nang vut do bang tay (sua nut Vut item ngay va dong bo hang doi bao ho tui do)",
-                                           "Nang cap tu mua HP/SP chuan nguong == 0, tuong tac NPC 12 (12992) kieu PimBot, bo fallback index 1 va tien kiem truoc khi roi doi",
-                                           "Nang cap toan dien Hen gio rieng tung Acc (co lap quyen so huu, cho thanh vien, auto-flee di chuyen an toan, hang doi 45p)"
-                                       ],
-                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg37/AllaAi-1.0.1-rg37-win-x64.zip",
-                         "sha256":  "B3C478F8061BEFCF01CAFB43276827BC56D46090D4F10D49E6F57D380464893E",
-                         "size_bytes":  157261751
                      }
                  ]
 }
