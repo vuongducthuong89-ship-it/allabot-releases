@@ -1,19 +1,33 @@
 {
-    "version":  "1.0.1-rg49",
-    "version_code":  255,
-    "release_date":  "2027-01-02",
-    "description":  "AllaAi 1.0.1-rg49 (Seq 255): Hotfix qua ngay (Rollover), diem danh, qua online, qua su kien 0x7C, qua ban be, sua ket dung tac vu/chuyen canh cong, chan Ket Gioi/Bang Phong \u003c Lv5 \u0026 bao toan day du rg48",
+    "version":  "1.0.1-rg50",
+    "version_code":  256,
+    "release_date":  "2027-01-03",
+    "description":  "AllaAi 1.0.1-rg50 (Seq 256): Event 2K mang 4 Pet, Map Popup chuan APK + Data/MapSprites.dat muc 2 \u0026 dong bo/toi uu Web Remote v1.3.5 (UI Atlas, Batch RPC, SelfWalkPredictor, HeadIcon \u0026 CardPortraits)",
     "changelog":  [
-                      "Sua loi qua ngay (Rollover 00:00 / 00:02 / 01:00): tach ConnectionCancellationToken cho vong lap nen, khong de nut Dung hoac lenh \u0027Tat ca...\u0027 giet monitor qua ngay, Di Gioi \u0026 heartbeat",
-                      "Sua Diem danh ngay, Qua Online, Qua Su kien 0x7C/OpenServer \u0026 Qua Ban be: chong spam 0x57, chong 0x02 ngay cu khoa 6 moc Online, giu nguyen danh sach Qua Ban be va thu lai cac moc sot luc 00:02/01:00",
-                      "Sua tinh trang ket trang thai \u0027Dung moi hanh dong\u0027 va \u0027Dang chuyen canh qua cong\u0027 sau khi chay/chay tran trong Map Popup",
-                      "Chien dau AI: chan nhan vat/phan than dung Ket Gioi (10010/10041) va Bang Phong (11014/20026) khi cap skill \u003c 5",
-                      "Bao toan day du tinh nang 1.0.1-rg48 (Tu dong Than Thuat 13032, Phan than Damage/Hybrid, Can Khon Thien Loi 14054 cho 2K/40NPC/Boss Doan/12938, doi qua 0x7C/0003 thang 01/2027)"
+                      "Event 2K: ho tro cau hinh 4 Pet mang theo (Event2KCarryPetDialog / Event2KCarryPetSyncPlanner), dong bo AI/Skill va doi hinh leo thap 2K",
+                      "Map Popup \u0026 MapSprites.dat: chuan hoa hoat anh nhan vat/pet/NPC, frame offset \u0026 di chuyen/cuoi theo APK TS Origin VTC, nang cap Data/MapSprites.dat muc 2",
+                      "Web Remote v1.3.5: dong bo Map Popup thuc chuan APK (SelfWalkPredictor, MotionTrack, HeadIcon avatar HUD, CardPortraits, Batch Asset RPC, UI Atlas 1 request) va toi uu quota Cloudflare Relay Free-Tier",
+                      "Bao toan day du ban sua loi 1.0.1-rg49 (Qua ngay Rollover, Diem danh, Qua Online, 0x7C, Qua Ban be, sua ket Dung/Chuyen canh, chan Ket Gioi/Bang Phong \u003c Lv5) va 1.0.1-rg48"
                   ],
-    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg49/AllaAi-1.0.1-rg49-win-x64.zip",
-    "sha256":  "BB631CFF9243139101150D7CF8A733E442AF452AE223A393680A3EDC8EDDD780",
-    "size_bytes":  27020652,
+    "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg50/AllaAi-1.0.1-rg50-win-x64.zip",
+    "sha256":  "EE5E5D2F9B6B717F7C10D176D9848BCC1AD7E50A1CB0405C2648B757777411A1",
+    "size_bytes":  27113207,
     "releases":  [
+                     {
+                         "version":  "1.0.1-rg50",
+                         "version_code":  256,
+                         "release_date":  "2027-01-03",
+                         "description":  "AllaAi 1.0.1-rg50 (Seq 256): Event 2K mang 4 Pet, Map Popup chuan APK + Data/MapSprites.dat muc 2 \u0026 dong bo/toi uu Web Remote v1.3.5 (UI Atlas, Batch RPC, SelfWalkPredictor, HeadIcon \u0026 CardPortraits)",
+                         "changelog":  [
+                                           "Event 2K: ho tro cau hinh 4 Pet mang theo (Event2KCarryPetDialog / Event2KCarryPetSyncPlanner), dong bo AI/Skill va doi hinh leo thap 2K",
+                                           "Map Popup \u0026 MapSprites.dat: chuan hoa hoat anh nhan vat/pet/NPC, frame offset \u0026 di chuyen/cuoi theo APK TS Origin VTC, nang cap Data/MapSprites.dat muc 2",
+                                           "Web Remote v1.3.5: dong bo Map Popup thuc chuan APK (SelfWalkPredictor, MotionTrack, HeadIcon avatar HUD, CardPortraits, Batch Asset RPC, UI Atlas 1 request) va toi uu quota Cloudflare Relay Free-Tier",
+                                           "Bao toan day du ban sua loi 1.0.1-rg49 (Qua ngay Rollover, Diem danh, Qua Online, 0x7C, Qua Ban be, sua ket Dung/Chuyen canh, chan Ket Gioi/Bang Phong \u003c Lv5) va 1.0.1-rg48"
+                                       ],
+                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg50/AllaAi-1.0.1-rg50-win-x64.zip",
+                         "sha256":  "EE5E5D2F9B6B717F7C10D176D9848BCC1AD7E50A1CB0405C2648B757777411A1",
+                         "size_bytes":  27113207
+                     },
                      {
                          "version":  "1.0.1-rg49",
                          "version_code":  255,
@@ -156,22 +170,6 @@
                          "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg37/AllaAi-1.0.1-rg37-win-x64.zip",
                          "sha256":  "B3C478F8061BEFCF01CAFB43276827BC56D46090D4F10D49E6F57D380464893E",
                          "size_bytes":  157261751
-                     },
-                     {
-                         "version":  "1.0.1-rg36",
-                         "version_code":  235,
-                         "release_date":  "2026-12-25",
-                         "description":  "AllaAi 1.0.1-rg36 (Seq 235): Them server Truong Giac - New, nang cap thung do \u0026 trang bi thu cong, uu tien an SP, toi uu RAM Gen2/LOH, cai tien tab Tai sinh \u0026 luong warp cong Nhat Nguyet, refactor UI \u0026 Equipment",
-                         "changelog":  [
-                                           "Them server moi Truong Giac - New (103.82.28.196:6614, ServerId=23, Index=21) dong bo tren AllaBotCS va cac ban Lite",
-                                           "Nang cap thung do \u0026 trang bi thu cong (ManualEquipmentPolicy, xep hang tuan tu double-click/mac-thao, tu don ruong khi ranh)",
-                                           "Toi uu uu tien an SP, giam loi RAM (LowRamModeManager compact Gen2/LOH khi PrivateMemory \u003e 280MB) \u0026 dong bo nhanh che do Train/AI",
-                                           "Cai tien tab Tai sinh \u0026 luong warp cong (cau noi Nhat Nguyet Dien Dao 59841 tu roi doi \u0026 qua Thai Am Tinh Quan)",
-                                           "Refactor UI \u0026 Equipment (tach AccountInventoryTableView, AccountAutomationSettingsView, AccountEventExchangeTab, AccountPartySidebar, GameState.Equipment.*)"
-                                       ],
-                         "download_url":  "https://github.com/vuongducthuong89-ship-it/allabot-releases/releases/download/v1.0.1-rg36/AllaAi-1.0.1-rg36-win-x64.zip",
-                         "sha256":  "36BC8618EFADDF685A1B11236B8BEA1AC3320A22E47FBEE2B11B70CFFBDCDBD0",
-                         "size_bytes":  157129695
                      }
                  ]
 }
